@@ -38,7 +38,7 @@ public class LeaderboardManager : MonoBehaviour
     public bool saveOnAdd = true;
 
     private string _savePath;
-    private int _maxEntries = 100;
+    public int maxEntries { get; private set; } = 100; 
 
     private void Awake()
     {
@@ -82,7 +82,7 @@ public class LeaderboardManager : MonoBehaviour
         leaderboard.entries.Add(new LeaderboardEntry { name = newName, score = newScore });
         leaderboard.entries = leaderboard.entries
             .OrderByDescending(e => e.score)
-            .Take(_maxEntries)
+            .Take(maxEntries)
             .ToList();
 
         if (saveOnAdd)

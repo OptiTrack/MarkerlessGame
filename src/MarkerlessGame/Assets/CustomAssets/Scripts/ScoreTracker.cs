@@ -16,13 +16,13 @@ public class ScoreTracker : MonoBehaviour
     private void OnEnable()
     {
         GameEventBus.Subscribe<HitContext>(UpdateScoreFromHit);
-        GameEventBus.Subscribe<DefeatEvent>(FinalizeScore);
+        GameEventBus.Subscribe<RoundOverContext>(FinalizeScore);
     }
 
     private void OnDisable()
     {
         GameEventBus.Unsubscribe<HitContext>(UpdateScoreFromHit);
-        GameEventBus.Unsubscribe<DefeatEvent>(FinalizeScore);
+        GameEventBus.Unsubscribe<RoundOverContext>(FinalizeScore);
     }
 
     public int GetCurrentScore()
@@ -61,7 +61,7 @@ public class ScoreTracker : MonoBehaviour
         GameEventBus.Raise(scoreContext);
     }
 
-    public void FinalizeScore(DefeatEvent context)
+    public void FinalizeScore(RoundOverContext context)
     {
         GameObject player = GameObject.FindGameObjectWithTag("Player"); // Could move reference to start if needed elsewhere
         
@@ -70,11 +70,11 @@ public class ScoreTracker : MonoBehaviour
             currentPlayerScore += ScoreValues.remainingHealth * (int)healthComponent.GetCurrentHealth();
         }
 
-        if (context.victim == null)
+        if (context.winner == null)
         {
             // No winner; timeout
         }
-        else if (context.victim.CompareTag("Enemy"))
+        else if (context.winner.CompareTag("Player"))
         {
             currentPlayerScore += ScoreValues.fightWon;
 
