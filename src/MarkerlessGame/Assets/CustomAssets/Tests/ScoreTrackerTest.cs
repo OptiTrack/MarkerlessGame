@@ -18,7 +18,7 @@ public class ScoreTrackerTest
         player.SetActive(false);
         player.tag = "Player";
         healthComponent = player.AddComponent<HealthComponent>();
-        healthComponent.maxHeatlh = 100;
+        healthComponent.maxHealth = 100;
         player.SetActive(true);
 
         // Setup for enemy game object
