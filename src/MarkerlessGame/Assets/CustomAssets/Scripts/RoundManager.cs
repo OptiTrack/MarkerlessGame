@@ -5,21 +5,34 @@ using UnityPipeline.Microsoft.CodeAnalysis.Operations;
 
 public class RoundManager : MonoBehaviour
 {
+    [System.Serializable]
+    public struct RoundStats
+    {
+        public int hitsLanded;
+        public int hitsDodged;
+        public int hitsBlocked;
+
+        // Add more stat trackers as needed, with corresponding event subscriptions
+    }
+
     public float timeLeftInSec;
     [SerializeField] private float _roundTimeInSec = 60;
     private bool isTimerStopped = true;
 
-    private ScoreTracker _scoreTracker;
     private GameObject player;
     private GameObject enemy;
 
+    public RoundStats currentRoundStats;
+
     private void OnEnable()
     {
+        GameEventBus.Subscribe<HitContext>(RecordHit);
         GameEventBus.Subscribe<HealthDepletedContext>(OnHealthDepletion);
     }
 
     private void OnDisable()
     {
+        GameEventBus.Unsubscribe<HitContext>(RecordHit);
         GameEventBus.Unsubscribe<HealthDepletedContext>(OnHealthDepletion);
     }
 
@@ -54,7 +67,17 @@ public class RoundManager : MonoBehaviour
         }
     }
 
-    private void StartTimer(bool reset = true)
+    public void StartRouund()
+    {
+
+    }
+
+    public void EndRound()
+    {
+        HandleRoundEnd();
+    }
+
+    public void StartTimer(bool reset = true)
     {
         if (reset)
         {
@@ -64,7 +87,7 @@ public class RoundManager : MonoBehaviour
         isTimerStopped = false;
     }
 
-    private void StopTimer(bool reset = false)
+    public void StopTimer(bool reset = false)
     {
         isTimerStopped = true;
 
@@ -90,5 +113,10 @@ public class RoundManager : MonoBehaviour
         };
 
         GameEventBus.Raise(roundContext);
+    }
+
+    private void RecordHit(HitContext context)
+    {
+        currentRoundStats.hitsLanded += 1;
     }
 }

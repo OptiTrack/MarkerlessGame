@@ -12,6 +12,7 @@ public struct HitContext : IEventPayload
     public GameObject attacker;
     public GameObject victim;
     public float baseDamage;
+    public float hitVelocity;
 }
 
 public struct RoundOverContext : IEventPayload

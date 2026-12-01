@@ -38,7 +38,9 @@ public class LeaderboardManager : MonoBehaviour
     public bool saveOnAdd = true;
 
     private string _savePath;
-    public int maxEntries { get; private set; } = 100; 
+    public int maxEntries { get; private set; } = 100;
+
+    private int nextEntryScore = -1;
 
     private void Awake()
     {
@@ -63,6 +65,8 @@ public class LeaderboardManager : MonoBehaviour
 
         LoadScores();
         GetScores();
+
+        GameEventBus.Subscribe<ScoreUpdateContext>(UpdateNextEntryScore);
     }
 
     private void OnDisable()
@@ -71,9 +75,11 @@ public class LeaderboardManager : MonoBehaviour
         {
             SaveScores();
         }
+
+        GameEventBus.Unsubscribe<ScoreUpdateContext>(UpdateNextEntryScore);
     }
 
-    public void AddEntry(string newName, int newScore)
+    public void AddEntry(string newName, int newScore, bool truncate = true)
     {
         // Input/data validation will be done outside of the manager by whatever collects the input and sends here
 
@@ -82,12 +88,42 @@ public class LeaderboardManager : MonoBehaviour
         leaderboard.entries.Add(new LeaderboardEntry { name = newName, score = newScore });
         leaderboard.entries = leaderboard.entries
             .OrderByDescending(e => e.score)
-            .Take(maxEntries)
             .ToList();
+
+        if (truncate)
+        {
+            leaderboard.entries = leaderboard.entries.Take(maxEntries).ToList();
+        }
 
         if (saveOnAdd)
         {
             SaveScores();
+        }
+    }
+
+    public void AddEntryByJson(string entryJson)
+    {
+        LeaderboardEntry newEntry = JsonUtility.FromJson<LeaderboardEntry>(entryJson);
+
+        string newName = newEntry.name;
+        int newScore = newEntry.score;
+
+        AddEntry(newName, newScore, false);
+    }
+
+    public void AddEntryByName(string newName)
+    {
+        AddEntry(newName, nextEntryScore, false);
+    }
+
+    public void RemoveEntryByName(string targetName)
+    {
+        LeaderboardEntry match = leaderboard.entries.Find(entry => entry.name == targetName);
+
+        if (match != null)
+        {
+            Debug.Log("Match found!");
+            leaderboard.entries.Remove(match);
         }
     }
 
@@ -129,5 +165,10 @@ public class LeaderboardManager : MonoBehaviour
         {
             Debug.LogWarning("JSON file(s) cannot be found and data can't be loaded. Check config and file paths.");
         }
+    }
+
+    private void UpdateNextEntryScore(ScoreUpdateContext context)
+    {
+        nextEntryScore = context.newScore;
     }
 }
