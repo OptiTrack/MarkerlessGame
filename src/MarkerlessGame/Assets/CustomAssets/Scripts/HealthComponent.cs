@@ -40,7 +40,11 @@ public class HealthComponent : MonoBehaviour, IHitResponder
 
         Debug.Log("After attack, health now at " + _currentHealth);
 
+<<<<<<< HEAD
         if (_currentHealth <= 0 && fireOnDeathEvent)
+=======
+        if (_currentHealth <= 0)
+>>>>>>> 8daed736825c46912e25b201908c6b64bc292b4c
         {
             OnDeath();
         }
@@ -52,6 +56,7 @@ public class HealthComponent : MonoBehaviour, IHitResponder
 
         DefeatEvent defeatEvent = new DefeatEvent
         {
+<<<<<<< HEAD
             victim = gameObject
         };
 
@@ -61,5 +66,11 @@ public class HealthComponent : MonoBehaviour, IHitResponder
         {
             Destroy(gameObject);
         }
+=======
+            Victim = gameObject
+        };
+
+        GameEventBus.Raise(defeatEvent);
+>>>>>>> 8daed736825c46912e25b201908c6b64bc292b4c
     }
 }
