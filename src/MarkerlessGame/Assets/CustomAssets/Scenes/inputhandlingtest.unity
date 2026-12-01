@@ -560,7 +560,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_Name
-      value: Idle1
+      value: Skeleton
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
+      propertyPath: m_TagString
+      value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 5866666021909216657, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_Controller
@@ -804,7 +808,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04b656a83a306894e840575cdf1f4ffe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Scripts::HealthComponent
-  maxHeatlh: 10
+  fireOnDeathEvent: 1
+  destroyOnDeath: 0
+  maxHealth: 100
 --- !u!114 &1839092073
 MonoBehaviour:
   m_ObjectHideFlags: 0
