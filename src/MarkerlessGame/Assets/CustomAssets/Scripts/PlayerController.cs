@@ -2,105 +2,109 @@ using UnityEngine;
 
 public class PlayerController : MonoBehaviour
 {
-    Animator anim;
+    private Animator _anim;
 
-    void Start()
+    private void Awake()
     {
-        anim = gameObject.GetComponent<Animator>();
+        _anim = gameObject.GetComponent<Animator>();
+        if (_anim == null)
+        {
+            Debug.LogError("No animator found");
+        }
     }
-    void Update()
+    private void Update()
     {
         if (Input.GetMouseButtonDown(0))
         {
-            anim.SetTrigger("LeftClick");
+            _anim.SetTrigger("LeftClick");
         } else
         {
             if (Input.GetMouseButtonDown(1))
             {
-                anim.SetTrigger("RightClick");
+                _anim.SetTrigger("RightClick");
              }
         }
         if (Input.GetKey(KeyCode.Z))
         {
-            anim.SetBool("Block", true);
+            _anim.SetBool("Block", true);
         } else
         {
-            anim.SetBool("Block", false);
+            _anim.SetBool("Block", false);
         }
         if (Input.GetKey(KeyCode.Q))
         {
-            anim.SetBool("Low", true);
+            _anim.SetBool("Low", true);
         } else
         {
-            anim.SetBool("Low", false);
+            _anim.SetBool("Low", false);
         }
         if (Input.GetKey(KeyCode.E))
         {
-            anim.SetBool("Hook", true);
+            _anim.SetBool("Hook", true);
         }
         else
         {
-            anim.SetBool("Hook", false);
+            _anim.SetBool("Hook", false);
         }
         if (Input.GetKey(KeyCode.R))
         {
-            anim.SetBool("Upper", true);
+            _anim.SetBool("Upper", true);
         }
         else
         {
-            anim.SetBool("Upper", false);
+            _anim.SetBool("Upper", false);
         }
         if (Input.GetKey(KeyCode.T))
         {
-            anim.SetBool("Overhand", true);
+            _anim.SetBool("Overhand", true);
         }
         else
         {
-            anim.SetBool("Overhand", false);
+            _anim.SetBool("Overhand", false);
         }
         if (Input.GetKey(KeyCode.F))
         {
-            anim.SetBool("Haymaker", true);
+            _anim.SetBool("Haymaker", true);
         }
         else
         {
-            anim.SetBool("Haymaker", false);
+            _anim.SetBool("Haymaker", false);
         }
         if (Input.GetKey(KeyCode.X))
         {
-            anim.SetBool("Feint", true);
+            _anim.SetBool("Feint", true);
         }
         else
         {
-            anim.SetBool("Feint", false);
+            _anim.SetBool("Feint", false);
         }
         if (Input.GetKey(KeyCode.W))
         {
-            anim.SetBool("Roll", true);
+            _anim.SetBool("Roll", true);
         }
         else
         {
-            anim.SetBool("Roll", false);
+            _anim.SetBool("Roll", false);
         }
         if (Input.GetKey(KeyCode.LeftShift))
         {
-            anim.SetBool("Slip", true);
+            _anim.SetBool("Slip", true);
         }
         else
         {
-            anim.SetBool("Slip", false);
+            _anim.SetBool("Slip", false);
         }
         if (Input.GetKeyDown(KeyCode.A))
         {
-            anim.SetTrigger("LeftDodge");
+            _anim.SetTrigger("LeftDodge");
         }
         if (Input.GetKeyDown(KeyCode.D))
         {
-            anim.SetTrigger("RightDodge");
+            _anim.SetTrigger("RightDodge");
         }
         if (Input.GetKeyDown(KeyCode.S))
         {
-            anim.SetTrigger("Duck");
+            _anim.SetTrigger("Duck");
         }
     }
 }
