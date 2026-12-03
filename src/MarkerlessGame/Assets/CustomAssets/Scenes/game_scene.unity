@@ -1068,7 +1068,7 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
+  near clip plane: 0.1
   far clip plane: 1000
   field of view: 60
   orthographic: 0
@@ -1097,11 +1097,11 @@ Transform:
   m_GameObject: {fileID: 1900725046}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2076487659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1900725050
 MonoBehaviour:
@@ -1296,15 +1296,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7355943
+      value: -0.08715578
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.6774224
+      value: 0.9961947
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalRotation.z
@@ -1316,7 +1316,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -85.285
+      value: 190
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -1350,6 +1350,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5644181102203560695, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 853214540}
+    - targetCorrespondingSourceObject: {fileID: 5644181102203560695, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1900725049}
     - targetCorrespondingSourceObject: {fileID: -3519091475015592830, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1136835635}
@@ -1434,7 +1437,6 @@ MonoBehaviour:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1900725049}
   - {fileID: 1900725528}
   - {fileID: 1196942896}
   - {fileID: 589494069}
