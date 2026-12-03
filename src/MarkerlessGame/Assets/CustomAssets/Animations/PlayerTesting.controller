@@ -2709,21 +2709,21 @@ AnimatorStateMachine:
   m_AnyStateTransitions: []
   m_EntryTransitions: []
   m_StateMachineTransitions:
-  - first: {fileID: -7397567118688724332}
-    second:
-    - {fileID: -2170481795863057273}
-  - first: {fileID: -6385282987712297006}
-    second:
-    - {fileID: -4723857081533779318}
-  - first: {fileID: 2332426588903282286}
-    second:
-    - {fileID: -7604308049307903397}
   - first: {fileID: 4025380648065517454}
     second:
     - {fileID: -5592090669994950325}
   - first: {fileID: -2338913915755973349}
     second:
     - {fileID: -8685731699452725482}
+  - first: {fileID: 2332426588903282286}
+    second:
+    - {fileID: -7604308049307903397}
+  - first: {fileID: -6385282987712297006}
+    second:
+    - {fileID: -4723857081533779318}
+  - first: {fileID: -7397567118688724332}
+    second:
+    - {fileID: -2170481795863057273}
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: 50, y: 20, z: 0}
   m_EntryPosition: {x: 50, y: 120, z: 0}
@@ -3003,7 +3003,7 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 1
   serializedVersion: 3
-  m_TransitionDuration: 0
+  m_TransitionDuration: 0.1
   m_TransitionOffset: 0
   m_ExitTime: 0.95
   m_HasExitTime: 1
@@ -3842,7 +3842,7 @@ AnimatorStateMachine:
   m_ChildStateMachines:
   - serializedVersion: 1
     m_StateMachine: {fileID: -4870182263038530006}
-    m_Position: {x: 310, y: 0, z: 0}
+    m_Position: {x: 310, y: 10, z: 0}
   - serializedVersion: 1
     m_StateMachine: {fileID: -4758648461368264495}
     m_Position: {x: 310, y: 230, z: 0}
