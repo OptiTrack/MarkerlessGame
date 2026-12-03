@@ -87,7 +87,7 @@ ModelImporter:
   humanDescription:
     serializedVersion: 3
     human:
-    - boneName: Skeleton 001_Root
+    - boneName: Skeleton 001_Hips
       humanName: Hips
       limit:
         min: {x: 0, y: 0, z: 0}
