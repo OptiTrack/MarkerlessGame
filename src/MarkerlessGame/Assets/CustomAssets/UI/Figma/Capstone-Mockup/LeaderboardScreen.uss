@@ -1,0 +1,258 @@
+.standardbutton-standard-primary-l {
+    display: flex;
+    padding: 2px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: rgb(255, 255, 255);
+    color: rgb(17, 17, 17);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 14px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.standardbutton-standard-primary-l:active {
+    padding: 2px;
+    background-color: rgba(255, 255, 255, 0.4);
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+}
+
+.standardbutton-standard-primary-l:hover {
+    padding: 2px;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+}
+
+.icon-outline-null {
+    display: flex;
+    width: 14px;
+    height: 14px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.leaderboardrow-even {
+    display: flex;
+    width: 700px;
+    height: 72px;
+    padding: 0 24px;
+    align-items: center;
+    border-width: 1px;
+    border-color: rgb(31, 31, 31);
+    background-color: rgb(14, 14, 14);
+    flex-direction: row;
+}
+
+.leaderboardrow-odd-2 {
+    display: flex;
+    width: 700px;
+    height: 72px;
+    padding: 0 24px;
+    align-items: center;
+    border-width: 1px;
+    border-color: rgb(31, 31, 31);
+    background-color: rgb(9, 9, 9);
+    flex-direction: row;
+}
+
+.retrylevelbutton {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: rgb(204, 34, 34);
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.retrylevelbutton:active {
+    width: 375.441px;
+    opacity: 0.78;
+}
+
+.retrylevelbutton:disabled {
+    width: 375.441px;
+    opacity: 0.4;
+}
+
+.retrylevelbutton:hover {
+    width: 375.441px;
+    opacity: 0.92;
+}
+
+.savescorebutton {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: rgb(255, 255, 255);
+    color: rgb(17, 17, 17);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.savescorebutton:active {
+    width: 375.441px;
+    opacity: 0.78;
+}
+
+.savescorebutton:disabled {
+    width: 375.441px;
+    opacity: 0.4;
+}
+
+.savescorebutton:hover {
+    width: 375.441px;
+    opacity: 0.92;
+}
+
+.leaderboardrow-even-2 {
+    display: flex;
+    width: 700px;
+    height: 72px;
+    padding: 0 24px;
+    align-items: center;
+    border-width: 1px;
+    border-color: rgb(82, 82, 82);
+    background-color: rgb(204, 34, 34);
+    flex-direction: row;
+}
+
+.retrylevelbutton-2 {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    opacity: 0.92;
+    background-color: rgb(204, 34, 34);
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.retrylevelbutton-3 {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    opacity: 0.78;
+    background-color: rgb(204, 34, 34);
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.retrylevelbutton-4 {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    opacity: 0.4;
+    background-color: rgb(204, 34, 34);
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.savescorebutton-2 {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    opacity: 0.92;
+    background-color: rgb(255, 255, 255);
+    color: rgb(17, 17, 17);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.savescorebutton-3 {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    opacity: 0.78;
+    background-color: rgb(255, 255, 255);
+    color: rgb(17, 17, 17);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.savescorebutton-4 {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    opacity: 0.4;
+    background-color: rgb(255, 255, 255);
+    color: rgb(17, 17, 17);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.leaderboardrow-highlight {
+    display: flex;
+    width: 700px;
+    height: 72px;
+    padding: 0 24px;
+    align-items: center;
+    border-width: 1px;
+    border-color: rgb(82, 82, 82);
+    background-color: rgb(204, 34, 34);
+    color: rgb(255, 255, 255);
+    flex-direction: row;
+}
+
+.row-label {
+    display: flex;
+    width: 8%;
+    height: 32px;
+    flex-direction: column;
+    justify-content: center;
+    flex-shrink: 0;
+    color: rgb(102, 102, 102);
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 22px;
+    white-space: normal;
+}
+
+.leaderboardrow-highlight > .row-label {
+    color: rgb(255, 255, 255);
+}
