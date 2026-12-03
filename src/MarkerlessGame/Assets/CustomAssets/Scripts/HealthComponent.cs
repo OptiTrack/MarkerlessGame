@@ -40,7 +40,6 @@ public class HealthComponent : MonoBehaviour, IHitResponder
 
         Debug.Log("After attack, health now at " + _currentHealth);
 
-
         if (_currentHealth <= 0 && fireOnDeathEvent)
         {
             OnDeath();
