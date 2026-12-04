@@ -116,6 +116,6 @@
                 <ui:Label text="[ FEED 01 ]" class="unity-label" style="flex-shrink: 0; color: rgb(168, 168, 168); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 19px; letter-spacing: 1.8px; white-space: nowrap;"/>
             </ui:VisualElement>
         </ui:VisualElement>
-        <ui:Button text="START GAME" class="retrylevelbutton unity-button" style="width: 822.24px; height: 164px; padding: 11.714px; flex-shrink: 0; font-size: 82px; -unity-font-style: bold; margin-top: 80px; margin-right: 0; margin-bottom: 0; margin-left: 0;"/>
+        <ui:Button name= "StartButton" text="START GAME" class="retrylevelbutton unity-button" style="width: 822.24px; height: 164px; padding: 11.714px; flex-shrink: 0; font-size: 82px; -unity-font-style: bold; margin-top: 80px; margin-right: 0; margin-bottom: 0; margin-left: 0;"/>
     </ui:VisualElement>
 </ui:UXML>
