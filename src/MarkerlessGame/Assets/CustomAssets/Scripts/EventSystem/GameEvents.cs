@@ -30,7 +30,7 @@ public struct ScoreUpdateContext : IEventPayload
 
 public struct HealthAdjustedContext : IEventPayload
 {
-    public GameObject entity;
+    public GameObject entity;                                       
     public HealthComponent healthComponent;
     public float newHealth;
 }
