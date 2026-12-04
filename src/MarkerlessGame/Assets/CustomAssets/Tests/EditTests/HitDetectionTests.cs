@@ -65,7 +65,9 @@ public class HitDetectionTests
             baseDamage = 40.0f + 40.0f * 2.0f
         };
 
-        Assert.AreEqual(expectedContext, actualContext, "Damage scaling was not applied correctly to attack.");
+        Assert.AreEqual(expectedContext.attacker, actualContext.attacker, "Attackers in the hit context differ.");
+        Assert.AreEqual(expectedContext.victim, actualContext.victim, "Victims in the hit context differ.");
+        Assert.AreEqual(expectedContext.baseDamage, actualContext.baseDamage, "Damage in the hit context differ.");
     }
 
     // Tests hurtboxes recieving a hit context/event (from a hitbox), applying it's own damage multiplier,

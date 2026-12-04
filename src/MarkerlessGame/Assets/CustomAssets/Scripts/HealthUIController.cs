@@ -64,12 +64,13 @@ public class HealthUIController : MonoBehaviour
 
     private void UpdateHealthUI(HealthAdjustedContext context)
     {
-
         string tag = context.entity.tag;
         float newHealth = Mathf.Clamp(context.healthComponent.GetCurrentHealth(), 0f, _maxHealth);
         float healthPercent = _maxHealth > 0
             ? newHealth / _maxHealth
             : 0f;
+
+        Debug.Log("Attempting to update the health UI. " + "Tag: " + tag);
 
         if (tag == "Player"){
             DisplayPlayerHealth(healthPercent);
@@ -80,7 +81,7 @@ public class HealthUIController : MonoBehaviour
 
     public void DisplayPlayerHealth(float healthPercent)
     {
-        Debug.Log("HealthUIController received health event");
+        Debug.Log("HealthUIController received health event for the player");
         if (_playerHealthText == null || _healthBarFill == null)
             return;
 
@@ -96,6 +97,8 @@ public class HealthUIController : MonoBehaviour
 
     public void DisplayEnemyHealth(float healthPercent)
     {
+
+        Debug.Log("HealthUIController received health event for the enemy");
         if (_enemyHealthText == null || _enemyHealthBars == null)
             return;
 

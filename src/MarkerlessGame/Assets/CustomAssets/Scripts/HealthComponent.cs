@@ -9,12 +9,12 @@ public class HealthComponent : MonoBehaviour, IHitResponder
     public float maxHealth = 100f;
     private float _currentHealth;
 
-    private void Awake() => SetHealth(maxHealth);
+    private void Start() => SetHealth(maxHealth);
 
     public void SetHealth(float value)
     {
         _currentHealth = Mathf.Clamp(value, 0, maxHealth);
-        Debug.Log($"Health set to {_currentHealth}");
+        // Debug.Log($"Health set to {_currentHealth}");
 
         HealthAdjustedContext healthAdjustedContext = new HealthAdjustedContext
         {
@@ -34,11 +34,11 @@ public class HealthComponent : MonoBehaviour, IHitResponder
     // Method required by IHitResponder interface; accepts a hit context sent by hurtbox
     public void HandleHit(HitContext context)
     {
-        Debug.Log("Before atttack, health at " + _currentHealth);
+        // Debug.Log("Before atttack, health at " + _currentHealth);
 
         SetHealth(_currentHealth - context.baseDamage);
 
-        Debug.Log("After attack, health now at " + _currentHealth);
+        // Debug.Log("After attack, health now at " + _currentHealth);
 
         if (_currentHealth <= 0 && fireOnDeathEvent)
         {
@@ -48,14 +48,15 @@ public class HealthComponent : MonoBehaviour, IHitResponder
 
     void OnDeath()
     {
-        Debug.Log("Health at 0, object is dead");
+        // Debug.Log("Health at 0, object is dead");
 
-        DefeatEvent defeatEvent = new DefeatEvent
+        HealthDepletedContext context = new HealthDepletedContext
         {
-            victim = gameObject
+            entity = gameObject,
+            healthComponent = this
         };
 
-        GameEventBus.Raise(defeatEvent);
+        GameEventBus.Raise(context);
 
         if (destroyOnDeath)
         {
