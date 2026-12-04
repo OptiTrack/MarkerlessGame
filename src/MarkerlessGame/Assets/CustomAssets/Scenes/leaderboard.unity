@@ -2949,7 +2949,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 741cf744761d30f4c97c2e6becb9d8d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Scripts::Hitbox
-  attack: {fileID: 11400000, guid: e303dfde78ec8a3438b936948a84c544, type: 2}
+  attack: {fileID: 11400000, guid: 4832ad5e18e362541a02f8920fd20e11, type: 2}
   speedCalculator: {fileID: 2051550425}
 --- !u!1 &2080836305
 GameObject:
