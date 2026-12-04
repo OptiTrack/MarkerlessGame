@@ -7,6 +7,7 @@ using UnityEngine.Rendering;
 public class Hurtbox : MonoBehaviour
 {
     public float damageMultiplier = 1f;
+    public bool isListening = true;
 
     private IHitResponder[] _responders;
 
@@ -23,6 +24,11 @@ public class Hurtbox : MonoBehaviour
 
     public void RecieveHit(HitContext context)
     {
+        if (!isListening)
+        {
+            return;
+        }
+
         context.baseDamage *= damageMultiplier;
 
         GameEventBus.Raise(context);
