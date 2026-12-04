@@ -191,7 +191,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9931959}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 619d389e0d23d4781bea491da2d32d90, type: 3}
   m_Name: 
@@ -225,7 +225,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9931959}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b87cd8983c27f4e76a3c73838b51a011, type: 3}
   m_Name: 
@@ -234,6 +234,11 @@ MonoBehaviour:
   _pointsPerUpdate: 250
   _updateInterval: 1.5
   _maxUpdates: 10
+--- !u!1 &229220441 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4394627511276918094, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
+  m_PrefabInstance: {fileID: 365284767}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &365284767
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -268,19 +273,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.9956328
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: 0.09335598
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -288,7 +293,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 10.713
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -472,7 +477,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 077da34d2d6ef486eb296d3fc5ccd220, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Scripts::ScoreUIController
-  _scoreTracker: {fileID: 0}
 --- !u!1 &813801906
 GameObject:
   m_ObjectHideFlags: 0
@@ -483,12 +487,11 @@ GameObject:
   m_Component:
   - component: {fileID: 813801907}
   - component: {fileID: 813801911}
-  - component: {fileID: 813801910}
   - component: {fileID: 813801909}
   - component: {fileID: 813801908}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hurtbox
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -501,13 +504,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 813801906}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.04318193, y: -0.0016803831, z: 0.0036827764, w: 0.999059}
-  m_LocalPosition: {x: 0.319, y: 0.033, z: -0.065}
+  m_LocalRotation: {x: 0.1557665, y: 0.27729324, z: -0.6703232, w: 0.67045665}
+  m_LocalPosition: {x: -0.003, y: 0.107, z: -0.053}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2076487657}
-  m_LocalEulerAnglesHint: {x: 4.95, y: -0.175, z: 0.415}
+  m_LocalEulerAnglesHint: {x: 35.494, y: 11.549, z: -86.281}
 --- !u!136 &813801908
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -521,16 +524,16 @@ CapsuleCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.16721244
-  m_Height: 0.5873113
+  m_Radius: 0.21
+  m_Height: 0.63
   m_Direction: 1
-  m_Center: {x: -0.31958017, y: 0.03486151, z: 0.013209188}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &813801909
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -558,21 +561,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &813801910
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 813801906}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 04b656a83a306894e840575cdf1f4ffe, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Scripts::HealthComponent
-  fireOnDeathEvent: 1
-  destroyOnDeath: 0
-  maxHealth: 100
 --- !u!114 &813801911
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -598,9 +586,9 @@ GameObject:
   - component: {fileID: 853214543}
   - component: {fileID: 853214542}
   - component: {fileID: 853214541}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hurtbox
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -613,13 +601,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 853214539}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.013690544, y: 0.16650942, z: -0.6536574, w: 0.7381187}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2076487659}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 13.762, y: 13.571, z: -81.409}
 --- !u!136 &853214541
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -633,14 +621,14 @@ CapsuleCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.1
-  m_Height: 0.35
+  m_Radius: 0.21
+  m_Height: 0.56
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &853214542
@@ -701,9 +689,9 @@ GameObject:
   - component: {fileID: 1136835638}
   - component: {fileID: 1136835637}
   - component: {fileID: 1136835636}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hitbox
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -736,9 +724,9 @@ CapsuleCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -917,9 +905,9 @@ GameObject:
   - component: {fileID: 1546297159}
   - component: {fileID: 1546297158}
   - component: {fileID: 1546297157}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Hurtbox
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -965,7 +953,7 @@ CapsuleCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
@@ -1025,9 +1013,9 @@ GameObject:
   - component: {fileID: 1824403300}
   - component: {fileID: 1824403299}
   - component: {fileID: 1824403298}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hitbox
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1060,7 +1048,7 @@ CapsuleCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   m_LayerOverridePriority: 0
   m_IsTrigger: 1
   m_ProvidesContacts: 0
@@ -1137,9 +1125,9 @@ GameObject:
   - component: {fileID: 1849172497}
   - component: {fileID: 1849172496}
   - component: {fileID: 1849172495}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Hitbox
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1172,9 +1160,9 @@ CapsuleCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -1249,9 +1237,9 @@ GameObject:
   - component: {fileID: 1879371900}
   - component: {fileID: 1879371899}
   - component: {fileID: 1879371898}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Hitbox
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1284,9 +1272,9 @@ CapsuleCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -1360,6 +1348,7 @@ GameObject:
   - component: {fileID: 1900725048}
   - component: {fileID: 1900725047}
   - component: {fileID: 1900725050}
+  - component: {fileID: 1900725051}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1406,7 +1395,7 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.1
+  near clip plane: 0.16
   far clip plane: 1000
   field of view: 60
   orthographic: 0
@@ -1434,13 +1423,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1900725046}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0.01625862, y: 0.12801087, z: 0.056862526, w: 0.9900079}
+  m_LocalPosition: {x: -0.01, y: -0.128, z: -0.113}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2076487659}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 1.01, y: 14.794, z: 6.706}
 --- !u!114 &1900725050
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1485,6 +1474,19 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &1900725051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900725046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f2b7da3f0841b74cb6a669bc5801567, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Scripts::ZTargeting
+  tagetObject: {fileID: 229220441}
 --- !u!1 &1900725526
 GameObject:
   m_ObjectHideFlags: 0
@@ -1630,7 +1632,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 16.25
+      value: 16.527
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1701,9 +1703,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2076487662}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2076487663}
   m_SourcePrefab: {fileID: 100100000, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
 --- !u!1 &2076487656 stripped
 GameObject:
@@ -1757,20 +1756,6 @@ MonoBehaviour:
   fireOnDeathEvent: 1
   destroyOnDeath: 0
   maxHealth: 100
---- !u!114 &2076487663
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2076487656}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 741cf744761d30f4c97c2e6becb9d8d0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Scripts::Hitbox
-  attack: {fileID: 0}
-  speedCalculator: {fileID: 0}
 --- !u!1 &2145257739
 GameObject:
   m_ObjectHideFlags: 0
@@ -1783,9 +1768,9 @@ GameObject:
   - component: {fileID: 2145257743}
   - component: {fileID: 2145257742}
   - component: {fileID: 2145257741}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Hurtbox
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1824,7 +1809,7 @@ Rigidbody:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_ImplicitCom: 0
   m_ImplicitTensor: 0
   m_UseGravity: 0
@@ -1860,7 +1845,7 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2

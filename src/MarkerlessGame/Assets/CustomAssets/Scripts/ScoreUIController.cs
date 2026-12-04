@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 public class ScoreUIController : MonoBehaviour
 {
     private Label _scoreLabel;
-    [SerializeField] private ScoreTracker _scoreTracker;
+
     private void OnEnable()
     {
         UIDocument uiDocument = GetComponent<UIDocument>();
@@ -27,7 +27,6 @@ public class ScoreUIController : MonoBehaviour
 
         // Listen for score changes.
         GameEventBus.Subscribe<ScoreUpdateContext>(UpdateScoreUI);
-        DisplayScore(_scoreTracker.GetCurrentScore());
 
     }
     private void OnDisable()
@@ -37,6 +36,7 @@ public class ScoreUIController : MonoBehaviour
 
     private void UpdateScoreUI(ScoreUpdateContext context)
     {
+        Debug.Log("Updating score UI");
         DisplayScore(context.newScore);
     }
 

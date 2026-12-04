@@ -1,3 +1,4 @@
+using UnityEditor.Build;
 using UnityEngine;
 
 public class ScoreTracker : MonoBehaviour
@@ -16,23 +17,46 @@ public class ScoreTracker : MonoBehaviour
     private void OnEnable()
     {
         GameEventBus.Subscribe<HitContext>(UpdateScoreFromHit);
-        GameEventBus.Subscribe<DefeatEvent>(FinalizeScore);
+        GameEventBus.Subscribe<RoundOverContext>(FinalizeScore);
     }
 
     private void OnDisable()
     {
         GameEventBus.Unsubscribe<HitContext>(UpdateScoreFromHit);
-        GameEventBus.Unsubscribe<DefeatEvent>(FinalizeScore);
+        GameEventBus.Unsubscribe<RoundOverContext>(FinalizeScore);
+    }
+
+    private void Awake()
+    {
+        UpdateCurrentScore(0);
     }
 
     public int GetCurrentScore()
+    {
+        return currentPlayerScore;
+    }
+
+    public void UpdateCurrentScore(int newScore)
+    {
+        currentPlayerScore = newScore;
+
+        ScoreUpdateContext scoreContext = new ScoreUpdateContext
         {
-            return currentPlayerScore;
-        }
+            newScore = currentPlayerScore
+        };
+
+        GameEventBus.Raise(scoreContext);
+    }
+
     public void UpdateScoreFromHit(HitContext context)
     {
+        int newCurrentScore = currentPlayerScore;
+
         GameObject attacker = context.attacker;
         GameObject victim = context.victim;
+
+
+        Debug.Log("Attempting to update score from hit " + "Attacker tag: " + attacker.tag + " Victim: " + victim.tag);
 
         // Return if an attacker or victim game object is missing
         if (attacker == null || victim == null)
@@ -49,43 +73,36 @@ public class ScoreTracker : MonoBehaviour
         {
             // Add logic here to check in context if a weakpoint was hit
 
+            Debug.Log("Player hit enemy! Adding points");
+
             // Scale added hit score based on damage/speed
-            currentPlayerScore += ScoreValues.regularHit * (int)context.baseDamage;
+            newCurrentScore += ScoreValues.regularHit * (int)context.baseDamage;
+            UpdateCurrentScore(newCurrentScore);
         }
-
-        ScoreUpdateContext scoreContext = new ScoreUpdateContext
-        {
-            newScore = currentPlayerScore
-        };
-
-        GameEventBus.Raise(scoreContext);
     }
 
-    public void FinalizeScore(DefeatEvent context)
+    public void FinalizeScore(RoundOverContext context)
     {
         GameObject player = GameObject.FindGameObjectWithTag("Player"); // Could move reference to start if needed elsewhere
-        
+
+        int newCurrentScore = currentPlayerScore;
+
         if (player != null && player.TryGetComponent<HealthComponent>(out HealthComponent healthComponent))
         {
-            currentPlayerScore += ScoreValues.remainingHealth * (int)healthComponent.GetCurrentHealth();
+            newCurrentScore += ScoreValues.remainingHealth * (int)healthComponent.GetCurrentHealth();
         }
 
-        if (context.victim == null)
+        if (context.winner == null)
         {
             // No winner; timeout
         }
-        else if (context.victim.CompareTag("Enemy"))
+        else if (context.winner.CompareTag("Player"))
         {
-            currentPlayerScore += ScoreValues.fightWon;
+            newCurrentScore += ScoreValues.fightWon;
 
-            currentPlayerScore += ScoreValues.remainingTime * (int)context.timeLeft;
+            newCurrentScore += ScoreValues.remainingTime * (int)context.timeLeft;
         }
 
-        ScoreUpdateContext scoreContext = new ScoreUpdateContext
-        {
-            newScore = currentPlayerScore
-        };
-
-        GameEventBus.Raise(scoreContext);
+        UpdateCurrentScore(newCurrentScore);
     }
 }
