@@ -14457,6 +14457,3978 @@
                     "name": "savescorebutton-4"
                 }
             ]
+        },
+        {
+            "assetName": "Start",
+            "rootNodeId": "165:875",
+            "contentHash": "e19d0e5709e75ce",
+            "generated": [
+                "images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png",
+                "images/img-12k7mf61rk26lr1lp87cq1awxetr-2109770.png",
+                "images/img-1g2x52p0166cty1ttwf7412di3ku-821.png",
+                "images/img-0vp6fhs0dotd0800hhowt0it4i0l-270.png",
+                "Start.uss",
+                "Start.uxml"
+            ],
+            "tokens": [],
+            "nodes": [
+                {
+                    "figmaNodeId": "165:875",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "width",
+                            "v": "960px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "1440px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "107px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "64px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "104px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "64px"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "column"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#000"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:660",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "82px"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10866",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "13px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "82px"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#FFF"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10867",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "width",
+                            "v": "287px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "82px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "28px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "28px"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10868",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/2/1",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#111"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "33px"
+                        },
+                        {
+                            "k": "letter-spacing",
+                            "v": "1px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10869",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "82px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "24px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "24px"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "space-between"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-grow",
+                            "v": "1"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "flex-basis",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "rgba(255, 255, 255, 0.15)"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10870",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/3/1",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#F4F4F4"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "letter-spacing",
+                            "v": "1.35px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10871",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/3/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10872",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/3/2/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "9px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "9px"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#C22"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10873",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/3/2/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#F4F4F4"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "20px"
+                        },
+                        {
+                            "k": "letter-spacing",
+                            "v": "1.7px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10874",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/1/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "13px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "82px"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#FFF"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:661",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "220px"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "column"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "center"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10875",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/2/1",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#F4F4F4"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "142px"
+                        },
+                        {
+                            "k": "-unity-font-style",
+                            "v": "bold"
+                        },
+                        {
+                            "k": "letter-spacing",
+                            "v": "-4px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10876",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/2/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#A8A8A8"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "24px"
+                        },
+                        {
+                            "k": "letter-spacing",
+                            "v": "4.2px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:662",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "547px"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "column"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "border-width",
+                            "v": "1px"
+                        },
+                        {
+                            "k": "border-color",
+                            "v": "#383838"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:663",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "830px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "495px"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:668",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "none"
+                        },
+                        {
+                            "k": "width",
+                            "v": "768px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "416px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10792",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "none"
+                        },
+                        {
+                            "k": "width",
+                            "v": "768px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "416px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10793",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "768px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "416px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10794",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/1/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "768px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "416px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10795",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "310px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "310px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "233px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "36px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10796",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/2/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "310px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "310px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10797",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/2/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "300px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "148px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "75px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10798",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "53px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "49px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "472px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "258px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10799",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "13px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10800",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "25px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10801",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "37px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10802",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "49px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10803",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/5",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4.6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4.6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "7px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "11px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10804",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/6",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4.6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4.6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "19px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "11px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10805",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/7",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4.6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4.6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "31px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "11px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10806",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/8",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4.6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4.6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "43px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "11px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10807",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/9",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "5.2px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "5.2px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10808",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/10",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "5.2px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "5.2px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "12px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10809",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/11",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "5.2px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "5.2px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "24px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10810",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/12",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "5.2px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "5.2px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "36px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10811",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/13",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "5.6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "5.6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "6px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "32px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10812",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/14",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "5.6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "5.6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "18px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "32px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10813",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/15",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "5.6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "5.6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "30px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "32px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10814",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/16",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "43px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10815",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/17",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "12px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "43px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10816",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/3/18",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "24px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "43px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10817",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "328px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "325px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "246px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "69px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10818",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/4/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "328px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "325px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10819",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/4/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "90px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "183px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "32px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "114px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10820",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/4/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "143px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "180px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "81px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "134px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10821",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/4/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "120px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "78px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "83px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "211px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10822",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/4/5",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "73px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "82px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "237px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "169px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10823",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/4/6",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "134px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "93px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "185px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "139px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10824",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/4/7",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "30px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "43px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "40px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "189px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10825",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "118px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "124px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "372px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "85px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10826",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "79px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "78px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "1px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "16px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10827",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "31px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "33px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "9px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "7px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10828",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "45px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "23px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "39px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "35px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10829",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "13px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "8px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "58px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "45px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10830",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/5",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "62px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "37px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "48px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "52px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10831",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/6",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "11px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "95px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "59px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10832",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/7",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "56px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "23px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "49px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "74px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10833",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/8",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "19px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "10px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "76px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "77px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10834",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/9",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "58px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "35px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "90px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10835",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/10",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "87px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "67px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "31px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10836",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/5/11",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "37px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "80px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10837",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "114px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "124px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "489px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "138px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10838",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "114px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "124px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10839",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "26px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "39px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "20px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10840",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "27px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "44px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "51px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "9px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10841",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "18px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "39px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "79px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "18px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10842",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/5",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "24px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "32px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "83px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "45px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10843",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/6",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "12px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "24px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "26px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "45px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10844",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/7",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "10px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "25px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "55px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "42px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10845",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/8",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "12px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "78px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "48px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10846",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/9",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "55px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "63px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "7px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "49px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10847",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/10",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "25px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "18px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "29px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "70px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10848",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/11",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "13px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "20px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "48px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "75px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10849",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/12",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "63px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "85px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "49px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "3px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10850",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/6/13",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "14px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "20px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "22px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "16px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10851",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/7",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "16.5px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "30.5px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "293px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "298px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10852",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/7/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4.8px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4.8px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "7px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10853",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/7/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "13px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10854",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/7/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "4px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "2px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "17px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10855",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/7/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "3.4px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "3.4px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "11px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "12px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10856",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/7/5",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "3px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "3px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "28px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10857",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/7/6",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "2.6px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "2.6px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "8px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "23px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10858",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/8",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "548px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "92px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "124px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "306px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10859",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/8/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "205px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "70px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "21px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10860",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/8/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "216px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "92px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "332px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10861",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/8/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "326px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "72px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10862",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/9",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "640px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "68px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "342px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10863",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/9/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "640px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10864",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/9/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "443px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "25px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "96px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "9px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10865",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/1/1/9/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "224px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "27px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "220px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "28px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png?fileID=2800000&guid=2a02a4f19d4b64530873f44b99f1a2cb&type=3#img-1gtr4tr1pqv7bv0qk09dt001mrio-149\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "166:1084",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/1/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "830px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "538px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-12k7mf61rk26lr1lp87cq1awxetr-2109770.png?fileID=2800000&guid=cf71ac3ecedf0427cac382cc1f62ffc4&type=3#img-12k7mf61rk26lr1lp87cq1awxetr-2109770\")"
+                        },
+                        {
+                            "k": "background-position-x",
+                            "v": "50%"
+                        },
+                        {
+                            "k": "background-position-y",
+                            "v": "0%"
+                        },
+                        {
+                            "k": "background-size",
+                            "v": "100% 92.007%"
+                        },
+                        {
+                            "k": "background-repeat",
+                            "v": "no-repeat"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10877",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "50px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "22px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "22px"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "space-between"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#111"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10878",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/2/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10879",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/2/1/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "7px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "18px"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#C22"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10880",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/2/1/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#F4F4F4"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "19px"
+                        },
+                        {
+                            "k": "letter-spacing",
+                            "v": "2px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10881",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Start",
+                    "path": "1/3/2/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#A8A8A8"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "19px"
+                        },
+                        {
+                            "k": "letter-spacing",
+                            "v": "1.8px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "167:10884",
+                    "cssClass": "",
+                    "styleClass": "retrylevelbutton",
+                    "doc": "Start",
+                    "path": "1/4",
+                    "tag": "Button",
+                    "classes": "retrylevelbutton unity-button",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "width",
+                            "v": "822.24px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "164px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "11.714px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "11.714px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "11.714px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "11.714px"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "column"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "center"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "flex-start"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#C22"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "82px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        }
+                    ]
+                }
+            ],
+            "components": [
+                {
+                    "className": "retrylevelbutton",
+                    "masterNodeId": "155:809",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "width",
+                            "v": "375.441px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74.884px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "column"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "center"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "flex-start"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#C22"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "37.442px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ],
+                    "doc": "Start"
+                }
+            ],
+            "states": [
+                {
+                    "className": "retrylevelbutton",
+                    "pseudo": ":active",
+                    "figmaNodeId": "155:823",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "375.441px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74.884px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "opacity",
+                            "v": "0.78"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "37.442px"
+                        }
+                    ],
+                    "doc": "Start"
+                },
+                {
+                    "className": "retrylevelbutton",
+                    "pseudo": ":disabled",
+                    "figmaNodeId": "155:830",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "375.441px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74.884px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "opacity",
+                            "v": "0.4"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "37.442px"
+                        }
+                    ],
+                    "doc": "Start"
+                },
+                {
+                    "className": "retrylevelbutton",
+                    "pseudo": ":hover",
+                    "figmaNodeId": "155:816",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "375.441px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74.884px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "opacity",
+                            "v": "0.92"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "37.442px"
+                        }
+                    ],
+                    "doc": "Start"
+                }
+            ],
+            "templateNames": [],
+            "classNames": [
+                {
+                    "key": "0abc403923c4fbb18253726d8a389cbdfc552f1f",
+                    "name": "retrylevelbutton"
+                },
+                {
+                    "key": "28b629cbd4404a7e993981d7691214a225a67dd1",
+                    "name": "icon-outline-null"
+                }
+            ]
         }
     ],
     "matchedMappings": [],

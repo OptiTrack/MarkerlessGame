@@ -85,7 +85,7 @@
                                 <ui:Label name="Score" text="0" class="unity-label" style="display: flex; width: 18%; height: 32px; flex-direction: column; justify-content: center; flex-shrink: 0; color: rgb(230, 230, 230); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 24px; -unity-text-align: middle-right; white-space: normal;"/>
                             </ui:VisualElement>
                             <ui:VisualElement name="Entry_10" class="leaderboardrow-even" style="width: 100%; flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-height: 0; flex-direction: row; align-self: stretch;">
-                                <ui:Label name="Rank" text="10" class="unity-label row-label"/>
+                                <ui:Label name="Rank" text="10" class="unity-label row-label" style="font-size: 22px;"/>
                                 <ui:Label name="Name" text="-" class="unity-label" style="display: flex; height: 32px; flex-direction: column; justify-content: center; flex-grow: 1; flex-shrink: 0; flex-basis: 0; color: rgb(199, 199, 199); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 24px; white-space: normal;"/>
                                 <ui:Label name="Score" text="0" class="unity-label" style="display: flex; width: 18%; height: 32px; flex-direction: column; justify-content: center; flex-shrink: 0; color: rgb(230, 230, 230); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 24px; -unity-text-align: middle-right; white-space: normal;"/>
                             </ui:VisualElement>
@@ -99,29 +99,29 @@
             </ui:VisualElement>
         </ui:VisualElement>
         <ui:VisualElement name="InitialsPopup" style="position: absolute; left: 0; right: 0; top: 0; bottom: 0; display: none; background-color: rgba(0, 0, 0, 0.85); justify-content: center; align-items: center; padding: 4%;">
-            <ui:VisualElement name="InitialsPanel" style="width: 75%; max-width: 900px; padding: 4%; background-color: rgb(20, 20, 20); border-width: 2px; border-color: rgb(180, 180, 180); flex-direction: column; align-items: center;">
-                <ui:Label text="ENTER YOUR INITIALS" style="font-size: 40px; color: rgb(255, 255, 255); margin-bottom: 8px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;);"/>
-                <ui:Label name="PopupScore" text="0 PTS" style="font-size: 30px; color: rgb(204, 34, 34); margin-bottom: 24px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;);"/>
+            <ui:VisualElement name="InitialsPanel" style="width: 80%; max-width: 900px; padding: 4%; background-color: rgb(20, 20, 20); border-width: 2px; border-color: rgb(180, 180, 180); flex-direction: column; align-items: center; height: 75%;">
+                <ui:Label text="ENTER YOUR INITIALS" style="font-size: 40px; color: rgb(255, 255, 255); margin-bottom: 8px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); -unity-font-style: bold;"/>
+                <ui:Label name="PopupScore" text="0 PTS" style="font-size: 30px; color: rgb(204, 34, 34); margin-bottom: 24px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); -unity-font-style: bold;"/>
                 <ui:VisualElement name="InitialSelectors" style="width: 100%; flex-direction: row; justify-content: center; align-items: stretch; margin-bottom: 24px;">
                     <ui:VisualElement name="LetterSelector_0" style="flex-grow: 1; flex-basis: 0; align-items: center; margin: 6px;">
-                        <ui:Button name="LetterUp_0" text="▲" class="arrow-button" style="width: 100%; height: 90px; font-size: 32px; background-color: rgb(255, 255, 255);"/>
-                        <ui:Label name="Letter_0" text="A" style="height: 90px; font-size: 56px; color: rgb(204, 34, 34); -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;);"/>
-                        <ui:Button name="LetterDown_0" text="▼" style="width: 100%; height: 90px; font-size: 32px; background-color: rgb(255, 255, 255);"/>
+                        <ui:Button name="LetterUp_0" text="▲" class="arrow-button" style="width: 100%; height: 250px; font-size: 32px;"/>
+                        <ui:Label name="Letter_0" text="A" style="height: 90px; font-size: 56px; color: rgb(255, 255, 255); -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); -unity-font-style: bold;"/>
+                        <ui:Button name="LetterDown_0" text="▼" class="arrow-button" style="width: 100%; height: 250px; font-size: 32px;"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="LetterSelector_1" style="flex-grow: 1; flex-basis: 0; align-items: center; margin: 6px;">
-                        <ui:Button name="LetterUp_1" text="▲" style="width: 100%; height: 90px; font-size: 32px; background-color: rgb(255, 255, 255);"/>
-                        <ui:Label name="Letter_1" text="A" style="height: 90px; font-size: 56px; color: rgb(204, 34, 34); -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;);"/>
-                        <ui:Button name="LetterDown_1" text="▼" style="width: 100%; height: 90px; font-size: 32px; background-color: rgb(255, 255, 255);"/>
+                        <ui:Button name="LetterUp_1" text="▲" class="arrow-button" style="width: 100%; height: 250px; font-size: 32px;"/>
+                        <ui:Label name="Letter_1" text="A" style="height: 90px; font-size: 56px; color: rgb(255, 255, 255); -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); -unity-font-style: bold;"/>
+                        <ui:Button name="LetterDown_1" text="▼" class="arrow-button" style="width: 100%; height: 250px; font-size: 32px;"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="LetterSelector_2" style="flex-grow: 1; flex-basis: 0; align-items: center; margin: 6px;">
-                        <ui:Button name="LetterUp_2" text="▲" style="width: 100%; height: 90px; font-size: 32px; background-color: rgb(255, 255, 255);"/>
-                        <ui:Label name="Letter_2" text="A" style="height: 90px; font-size: 56px; color: rgb(204, 34, 34); -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;);"/>
-                        <ui:Button name="LetterDown_2" text="▼" style="width: 100%; height: 90px; font-size: 32px; background-color: rgb(255, 255, 255);"/>
+                        <ui:Button name="LetterUp_2" text="▲" class="arrow-button" style="width: 100%; height: 250px; font-size: 32px;"/>
+                        <ui:Label name="Letter_2" text="A" style="height: 90px; font-size: 56px; color: rgb(255, 255, 255); -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); -unity-font-style: bold;"/>
+                        <ui:Button name="LetterDown_2" text="▼" class="arrow-button" style="width: 100%; height: 250px; font-size: 32px;"/>
                     </ui:VisualElement>
                 </ui:VisualElement>
                 <ui:VisualElement name="PopupActions" style="width: 100%; flex-direction: row; justify-content: center; -unity-font-definition: initial;">
-                    <ui:Button name="CancelInitialsButton" text="CANCEL" class="standardbutton-standard-primary-l" style="height: 80px; flex-grow: 1; margin-right: 0; margin-top: 0; margin-bottom: 0; margin-left: 0; font-size: 30px;"/>
-                    <ui:Button name="ConfirmInitialsButton" text="CONFIRM" class="standardbutton-standard-primary-l" style="height: 80px; flex-grow: 1; margin-left: 0; margin-top: 0; margin-right: 0; margin-bottom: 0; background-color: rgb(204, 34, 34); font-size: 30px; color: rgb(255, 255, 255);"/>
+                    <ui:Button name="CancelInitialsButton" text="CANCEL" class="standardbutton-standard-primary-l" style="height: 120px; flex-grow: 1; margin-right: 10px; margin-top: 10px; margin-bottom: 10px; margin-left: 10px; font-size: 30px;"/>
+                    <ui:Button name="ConfirmInitialsButton" text="CONFIRM" class="standardbutton-standard-primary-l" style="height: 120px; flex-grow: 1; margin-left: 10px; margin-top: 10px; margin-right: 10px; margin-bottom: 10px; background-color: rgb(204, 34, 34); font-size: 30px; color: rgb(255, 255, 255);"/>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>
