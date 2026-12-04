@@ -6,8 +6,24 @@ public class GameManager : MonoBehaviour
 
     [Header("PersistentObjects")]
     public GameObject[] persistentObjects;
+    public SceneLoader sceneLoader;
 
-    private void Awake()
+
+    private void OnEnable()
+    {
+        GameEventBus.Subscribe<RoundOverContext>(ShowLeaderboard);
+    }
+
+
+    private void OnDisable()
+    {
+        GameEventBus.Unsubscribe<RoundOverContext>(ShowLeaderboard);
+    }
+    private void ShowLeaderboard(RoundOverContext context)
+    {
+        sceneLoader.TransitionScenesByName("leaderboard");
+    }
+        private void Awake()
     {
         if (instance != null)
         {
