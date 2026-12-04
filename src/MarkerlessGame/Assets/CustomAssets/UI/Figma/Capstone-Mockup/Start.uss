@@ -1,0 +1,39 @@
+.retrylevelbutton {
+    display: flex;
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #C22;
+    color: #FFF;
+    -unity-font-definition: url("project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght");
+    font-size: 37.442px;
+    white-space: nowrap;
+}
+
+.retrylevelbutton:active {
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    opacity: 0.78;
+    font-size: 37.442px;
+}
+
+.retrylevelbutton:disabled {
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    opacity: 0.4;
+    font-size: 37.442px;
+}
+
+.retrylevelbutton:hover {
+    width: 375.441px;
+    height: 74.884px;
+    padding: 5.349px;
+    opacity: 0.92;
+    font-size: 37.442px;
+}
+
