@@ -106,5 +106,41 @@ public class PlayerController : MonoBehaviour
         {
             _anim.SetTrigger("Duck");
         }
+        if (Input.GetKeyDown(KeyCode.Keypad1))
+        {
+            _anim.SetTrigger("Select1");
+        }
+        if (Input.GetKeyDown(KeyCode.Keypad2))
+        {
+            _anim.SetTrigger("Select2");
+        }
+        if (Input.GetKeyDown(KeyCode.Keypad3))
+        {
+            _anim.SetTrigger("Select3");
+        }
+        if (Input.GetKeyDown(KeyCode.Keypad4))
+        {
+            _anim.SetTrigger("Select4");
+        }
+        if (Input.GetKeyDown(KeyCode.Keypad5))
+        {
+            _anim.SetTrigger("Select5");
+        }
+        if (Input.GetKeyDown(KeyCode.Keypad6))
+        {
+            _anim.SetTrigger("Select6");
+        }
+        if (Input.GetKeyDown(KeyCode.Keypad7))
+        {
+            _anim.SetTrigger("Select7");
+        }
+        if (Input.GetKeyDown(KeyCode.Keypad8))
+        {
+            _anim.SetTrigger("Select8");
+        }
+        if (Input.GetKeyDown(KeyCode.Keypad9))
+        {
+            _anim.SetTrigger("Select9");
+        }
     }
 }
