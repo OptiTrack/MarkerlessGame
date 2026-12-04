@@ -33,3 +33,10 @@ public struct HealthAdjustedContext : IEventPayload
     public HealthComponent healthComponent;
     public float newHealth;
 }
+
+public struct ButtonHit : IEventPayload
+{
+    public string buttonName;
+    public float cooldownDuration;
+
+}

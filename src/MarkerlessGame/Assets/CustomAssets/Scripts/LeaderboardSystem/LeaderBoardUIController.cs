@@ -8,6 +8,8 @@ public class LeaderboardUIController : MonoBehaviour
     [SerializeField] private LeaderboardManager _leaderboard;
     [SerializeField] private ScoreTracker _scoreTracker;
     [SerializeField] private string _playerName = "YOU";
+    [SerializeField] private PhysicalButton[] leaderboardButtons;
+    [SerializeField] private PhysicalButton[] initialsPopupButtons;
 
     private const int _maxEntries = 10;
 
@@ -28,6 +30,11 @@ public class LeaderboardUIController : MonoBehaviour
     private System.Action[] _downCallbacks = new System.Action[3];
     private char[] _initials = { 'A', 'A', 'A' };
 
+    private void Start()
+    {
+        SetButtonGroup(leaderboardButtons, true);
+        SetButtonGroup(initialsPopupButtons, false);
+    }
     private void OnEnable()
     {
         UIDocument uiDocument = GetComponent<UIDocument>();
@@ -62,12 +69,12 @@ public class LeaderboardUIController : MonoBehaviour
                 _root.Q<Label>($"Letter_{i}");
 
             if (_upButtons[i] != null) {
-                _upCallbacks[i] = () => ChangeLetter(index, -1);
+                _upCallbacks[i] = () => UpLetter(index);
                 _upButtons[i].clicked += _upCallbacks[i];
             }
 
             if (_downButtons[i] != null) {
-                _downCallbacks[i] = () => ChangeLetter(index, 1);
+                _downCallbacks[i] = () => DownLetter(index);
                 _downButtons[i].clicked += _downCallbacks[i];
             }
         }
@@ -259,7 +266,7 @@ public class LeaderboardUIController : MonoBehaviour
         int rowIndex)
     {
         // Reserve the final row for the player
-        
+
         _playerName = _scoreSaved ? new string(_initials) : "YOU";
         if (rowIndex == _maxEntries - 1)
         {
@@ -293,16 +300,30 @@ public class LeaderboardUIController : MonoBehaviour
         }
     }
 
-    private void ChangeLetter(int index, int direction)
+    public void UpLetter(int index)
     {
         // A = 0, Z = 25
         int current = _initials[index] - 'A';
 
-        current = (current + direction + 26) % 26;
+        current = (current -1 + 26) % 26;
 
         _initials[index] = (char)('A' + current);
 
         UpdateInitialsDisplay();
+        Debug.Log("Clicked Up Button");
+    }
+
+    public void DownLetter(int index)
+    {
+        // A = 0, Z = 25
+        int current = _initials[index] - 'A';
+
+        current = (current + 1 + 26) % 26;
+
+        _initials[index] = (char)('A' + current);
+
+        UpdateInitialsDisplay();
+        Debug.Log("Clicked Down Button");
     }
 
     private void UpdateInitialsDisplay()
@@ -314,7 +335,7 @@ public class LeaderboardUIController : MonoBehaviour
         }
     }
 
-    private void OpenInitialsPopup()
+    public void OpenInitialsPopup()
     {
         if (_scoreSaved)
             return;
@@ -329,14 +350,28 @@ public class LeaderboardUIController : MonoBehaviour
             scoreLabel.text = $"{_playerScore} PTS";
 
         _initialsPopup.style.display = DisplayStyle.Flex;
+        SetButtonGroup(leaderboardButtons, false);
+
+        SetButtonGroup(initialsPopupButtons, true);
+        Debug.Log("Clicked Save Score Button");
     }
 
-    private void CloseInitialsPopup()
+    public void CloseInitialsPopup()
     {
         _initialsPopup.style.display = DisplayStyle.None;
+
+        SetButtonGroup(leaderboardButtons, true);
+
+        SetButtonGroup(initialsPopupButtons, false);
+        Debug.Log("Clicked Cancel Button");
     }
 
-    private void ConfirmInitials()
+    public void RetryLevel()
+    {
+        Debug.Log("Clicked Retry Button");
+    }
+
+    public void ConfirmInitials()
     {
         if (_scoreSaved)
             return;
@@ -354,8 +389,20 @@ public class LeaderboardUIController : MonoBehaviour
 
         if (_saveButton != null)
             _saveButton.SetEnabled(false);
+        Debug.Log("Clicked Confirm Button");
+    }
+    private void SetButtonGroup(PhysicalButton[] buttons, bool interactable)
+    {
+        foreach (PhysicalButton button in buttons)
+        {
+            if (button != null)
+            {
+                button.SetInteractable(interactable);
+            }
+        }
     }
 
 }
+
 
   
