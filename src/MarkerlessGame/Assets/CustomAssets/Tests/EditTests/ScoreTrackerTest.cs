@@ -153,7 +153,7 @@ public class ScoreTrackerTest
         // New defeat context in which the player lost (i.e. player is the victim)
         RoundOverContext context = new RoundOverContext
         {
-            winner = player,
+            winner = enemy,
             timeLeft = timeLeft
         };
 
