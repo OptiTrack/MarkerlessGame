@@ -116,6 +116,8 @@ public class RoundManager : MonoBehaviour
     {
         Debug.Log("Round ending!");
 
+        StopTimer();
+
         RoundOverContext roundContext = new RoundOverContext
         {
             winner = winner,
