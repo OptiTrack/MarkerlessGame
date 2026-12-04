@@ -65,7 +65,7 @@ public class RoundManager : MonoBehaviour
             timeLeftInSec -= Time.deltaTime;
         }
 
-        if (timeLeftInSec <= 0)
+        if (timeLeftInSec <= 0 && !isTimerStopped)
         {
             StopTimer();
             HandleRoundEnd();

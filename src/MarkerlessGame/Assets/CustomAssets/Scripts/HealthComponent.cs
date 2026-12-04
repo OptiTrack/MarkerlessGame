@@ -8,11 +8,18 @@ public class HealthComponent : MonoBehaviour, IHitResponder
 
     public float maxHealth = 100f;
     private float _currentHealth;
+    public bool canTakeDamage = true;
 
     private void Start() => SetHealth(maxHealth);
 
     public void SetHealth(float value)
     {
+        if (!canTakeDamage)
+        {
+            Debug.Log("Can't take damage!");
+            return;
+        }
+
         _currentHealth = Mathf.Clamp(value, 0, maxHealth);
         // Debug.Log($"Health set to {_currentHealth}");
 
