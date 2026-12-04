@@ -35,6 +35,7 @@ public class LeaderboardUIController : MonoBehaviour
         SetButtonGroup(leaderboardButtons, true);
         SetButtonGroup(initialsPopupButtons, false);
     }
+
     private void OnEnable()
     {
         UIDocument uiDocument = GetComponent<UIDocument>();
