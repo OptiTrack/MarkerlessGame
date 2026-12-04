@@ -17,7 +17,7 @@ public struct HitContext : IEventPayload
 
 public struct RoundOverContext : IEventPayload
 {
-    public GameObject winner; // could change to the tag string?
+    public GameObject winner;
     public float timeLeft;
 
     // Change or add data as needed

@@ -17,6 +17,8 @@ public class RoundManager : MonoBehaviour
     [SerializeField] private float _roundTimeInSec = 60;
     private bool isTimerStopped = true;
 
+    public bool startOnAwake = false;
+
     private GameObject player;
     private GameObject enemy;
 
@@ -48,6 +50,11 @@ public class RoundManager : MonoBehaviour
         if (enemy == null)
         {
             Debug.LogError("Could not find enemy object in scene");
+        }
+
+        if (startOnAwake)
+        {
+            StartTimer();
         }
     }
 
@@ -107,6 +114,8 @@ public class RoundManager : MonoBehaviour
 
     private void HandleRoundEnd(GameObject winner = null)
     {
+        Debug.Log("Round ending!");
+
         RoundOverContext roundContext = new RoundOverContext
         {
             winner = winner,

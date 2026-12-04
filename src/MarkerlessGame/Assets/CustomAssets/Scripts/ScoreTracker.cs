@@ -1,3 +1,4 @@
+using UnityEditor.Build;
 using UnityEngine;
 
 public class ScoreTracker : MonoBehaviour
@@ -25,6 +26,11 @@ public class ScoreTracker : MonoBehaviour
         GameEventBus.Unsubscribe<RoundOverContext>(FinalizeScore);
     }
 
+    private void Awake()
+    {
+        UpdateCurrentScore(0);
+    }
+
     public int GetCurrentScore()
     {
         return currentPlayerScore;
@@ -49,6 +55,9 @@ public class ScoreTracker : MonoBehaviour
         GameObject attacker = context.attacker;
         GameObject victim = context.victim;
 
+
+        Debug.Log("Attempting to update score from hit " + "Attacker tag: " + attacker.tag + " Victim: " + victim.tag);
+
         // Return if an attacker or victim game object is missing
         if (attacker == null || victim == null)
         {
@@ -64,11 +73,12 @@ public class ScoreTracker : MonoBehaviour
         {
             // Add logic here to check in context if a weakpoint was hit
 
+            Debug.Log("Player hit enemy! Adding points");
+
             // Scale added hit score based on damage/speed
             newCurrentScore += ScoreValues.regularHit * (int)context.baseDamage;
+            UpdateCurrentScore(newCurrentScore);
         }
-
-        UpdateCurrentScore(newCurrentScore);
     }
 
     public void FinalizeScore(RoundOverContext context)
