@@ -65,7 +65,7 @@ public class RoundManager : MonoBehaviour
             timeLeftInSec -= Time.deltaTime;
         }
 
-        if (timeLeftInSec <= 0)
+        if (timeLeftInSec <= 0 && !isTimerStopped)
         {
             StopTimer();
             HandleRoundEnd();
@@ -115,6 +115,8 @@ public class RoundManager : MonoBehaviour
     private void HandleRoundEnd(GameObject winner = null)
     {
         Debug.Log("Round ending!");
+
+        StopTimer();
 
         RoundOverContext roundContext = new RoundOverContext
         {
