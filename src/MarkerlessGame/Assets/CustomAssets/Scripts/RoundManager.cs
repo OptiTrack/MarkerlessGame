@@ -67,7 +67,10 @@ public class RoundManager : MonoBehaviour
 
     public void StartRouund()
     {
+        StartTimer();
 
+        // Reset round stats
+        currentRoundStats = new RoundStats();
     }
 
     public void EndRound()

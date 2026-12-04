@@ -7,16 +7,6 @@ public class GameManager : MonoBehaviour
     [Header("PersistentObjects")]
     public GameObject[] persistentObjects;
 
-    private void OnEnable()
-    {
-        EventSubscription();
-    }
-
-    private void OnDisable()
-    {
-        EventSubscription(false);
-    }
-
     private void Awake()
     {
         if (instance != null)
@@ -28,18 +18,6 @@ public class GameManager : MonoBehaviour
         instance = this;
         DontDestroyOnLoad(instance);
         MarkPersistentObjects();
-    }
-
-    private void EventSubscription(bool subscribe = true)
-    {
-        if (subscribe)
-        {
-
-        } 
-        else
-        {
-
-        }
     }
 
     private void MarkPersistentObjects()
