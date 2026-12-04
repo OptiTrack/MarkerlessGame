@@ -16,10 +16,23 @@ ModelImporter:
     resampleCurves: 1
     optimizeGameObjects: 0
     removeConstantScaleCurves: 0
-    motionNodeName:
-    animationImportErrors:
-    animationImportWarnings:
-    animationRetargetingWarnings:
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'SelectReg5_FBX' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Skeleton 001_Spine' has translation animation
+      that will be discarded.\n\t'Skeleton 001_Spine1' has translation animation
+      that will be discarded.\n\t'Skeleton 001_Spine2' has translation animation
+      that will be discarded.\n\t'Skeleton 001_Spine2' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'Skeleton 001_Spine3'
+      has translation animation that will be discarded.\n\t'Skeleton 001_Spine4'
+      has translation animation that will be discarded.\n\t'Skeleton 001_Spine4'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Skeleton
+      001_Neck' has translation animation that will be discarded.\n\t'Skeleton 001_Neck1'
+      has translation animation that will be discarded.\n\t'Skeleton 001_Neck1' is
+      inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Skeleton
+      001_Head' has translation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 0
     importAnimatedCustomProperties: 0
     importConstraints: 0
@@ -30,7 +43,36 @@ ModelImporter:
     animationWrapMode: 0
     extraExposedTransformPaths: []
     extraUserProperties: []
-    clipAnimations: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: SelectReg5_FBX
+      takeName: SelectReg5_FBX
+      internalID: 7354669410023997755
+      firstFrame: 185
+      lastFrame: 282
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 1
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
     isReadable: 0
   meshes:
     lODScreenPercentages: []
@@ -505,7 +547,7 @@ ModelImporter:
         modified: 0
     skeleton:
     - name: Idle1 1(Clone)
-      parentName:
+      parentName: 
       position: {x: 0, y: 0, z: 0}
       rotation: {x: 0, y: 0, z: 0, w: 1}
       scale: {x: 1, y: 1, z: 1}
@@ -867,7 +909,7 @@ ModelImporter:
     legStretch: 0.05
     feetSpacing: 0
     globalScale: 1
-    rootMotionBoneName:
+    rootMotionBoneName: 
     hasTranslationDoF: 0
     hasExtraRoot: 1
     skeletonHasParents: 1
@@ -880,6 +922,6 @@ ModelImporter:
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
   additionalBone: 0
-  userData:
-  assetBundleName:
-  assetBundleVariant:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
