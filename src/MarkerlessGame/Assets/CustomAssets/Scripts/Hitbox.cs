@@ -24,7 +24,8 @@ public class Hitbox : MonoBehaviour
         {
             attacker = gameObject,
             victim = target.gameObject,
-            baseDamage = attackDamage
+            baseDamage = attackDamage,
+            hitVelocity = speedCalculator.currentSpeed
         };
 
         Debug.Log("Sending " + attackDamage + " to hurtbox");
