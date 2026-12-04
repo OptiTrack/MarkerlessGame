@@ -20,13 +20,11 @@ ModelImporter:
     animationImportErrors: 
     animationImportWarnings: "\nClip 'LeftHighUppercut_FBX' has import animation
       warnings that might lower retargeting quality:\nNote: Activate translation
-      DOF on avatar to improve retargeting quality.\n\t'Skeleton 001_Hips' has translation
-      animation that will be discarded.\n\t'Skeleton 001_Hips' is inbetween humanoid
+      DOF on avatar to improve retargeting quality.\n\t'Skeleton 001_Spine' has translation
+      animation that will be discarded.\n\t'Skeleton 001_Spine1' has translation
+      animation that will be discarded.\n\t'Skeleton 001_Spine2' has translation
+      animation that will be discarded.\n\t'Skeleton 001_Spine2' is inbetween humanoid
       transforms and has rotation animation that will be discarded.\n\t'Skeleton
-      001_Spine' has translation animation that will be discarded.\n\t'Skeleton 001_Spine1'
-      has translation animation that will be discarded.\n\t'Skeleton 001_Spine2'
-      has translation animation that will be discarded.\n\t'Skeleton 001_Spine2'
-      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Skeleton
       001_Spine3' has translation animation that will be discarded.\n\t'Skeleton
       001_Spine4' has translation animation that will be discarded.\n\t'Skeleton
       001_Spine4' is inbetween humanoid transforms and has rotation animation that
@@ -54,7 +52,7 @@ ModelImporter:
       firstFrame: 202
       lastFrame: 370
       wrapMode: 0
-      orientationOffsetY: 0
+      orientationOffsetY: 15
       level: 0
       cycleOffset: 0
       loop: 0
