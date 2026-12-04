@@ -141,10 +141,10 @@ AnimatorStateMachine:
     m_Position: {x: 660, y: 90, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -3257350583035036759}
-    m_Position: {x: 240, y: -70, z: 0}
+    m_Position: {x: 190, y: -50, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 8735667485487565605}
-    m_Position: {x: 450, y: -70, z: 0}
+    m_Position: {x: 440, y: -50, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -9086898976846906228}
     m_Position: {x: 670, y: -60, z: 0}
@@ -156,7 +156,7 @@ AnimatorStateMachine:
   m_AnyStatePosition: {x: 50, y: 20, z: 0}
   m_EntryPosition: {x: 50, y: 120, z: 0}
   m_ExitPosition: {x: 870, y: 120, z: 0}
-  m_ParentStateMachinePosition: {x: 40, y: -70, z: 0}
+  m_ParentStateMachinePosition: {x: -60, y: -30, z: 0}
   m_DefaultState: {fileID: 1327489750048805351}
 --- !u!1102 &-8813986494042804007
 AnimatorState:
@@ -286,9 +286,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.049116135
   m_TransitionOffset: 0
-  m_ExitTime: 0.9328859
+  m_ExitTime: 0.9328858
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -408,9 +408,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.05769205
   m_TransitionOffset: 0
-  m_ExitTime: 0.9328859
+  m_ExitTime: 0.932886
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -523,9 +523,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.037400484
   m_TransitionOffset: 0
-  m_ExitTime: 0.9328859
+  m_ExitTime: 0.93288594
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -2801,9 +2801,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.04111457
   m_TransitionOffset: 0
-  m_ExitTime: 0.9328859
+  m_ExitTime: 0.9328858
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -2826,9 +2826,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.07179475
   m_TransitionOffset: 0
-  m_ExitTime: 0.9328859
+  m_ExitTime: 0.93288594
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -3147,9 +3147,6 @@ AnimatorStateMachine:
   m_AnyStateTransitions: []
   m_EntryTransitions: []
   m_StateMachineTransitions:
-  - first: {fileID: -8919181877247706955}
-    second:
-    - {fileID: -2093284930882888790}
   - first: {fileID: 4025380648065517454}
     second:
     - {fileID: -5592090669994950325}
@@ -3165,6 +3162,9 @@ AnimatorStateMachine:
   - first: {fileID: -7397567118688724332}
     second:
     - {fileID: -2170481795863057273}
+  - first: {fileID: -8919181877247706955}
+    second:
+    - {fileID: -2093284930882888790}
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: 50, y: 20, z: 0}
   m_EntryPosition: {x: 50, y: 120, z: 0}
@@ -3337,9 +3337,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.05194521
   m_TransitionOffset: 0
-  m_ExitTime: 0.9328859
+  m_ExitTime: 0.9328858
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -3445,9 +3445,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.06379318
   m_TransitionOffset: 0
-  m_ExitTime: 0.9328859
+  m_ExitTime: 0.93288594
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -4292,7 +4292,7 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.060875416
   m_TransitionOffset: 0
   m_ExitTime: 0.9328859
   m_HasExitTime: 0
@@ -4981,9 +4981,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.04111433
   m_TransitionOffset: 0
-  m_ExitTime: 0.9328859
+  m_ExitTime: 0.9328858
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0

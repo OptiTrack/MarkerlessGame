@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1105 &110500000
+HumanTemplate:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Blender Human Template
+  m_BoneTemplate:
+    Chest: spine.002
+    Head: spine.006
+    Hips: spine
+    Jaw: 
+    Left Index Distal: f_index.03.L
+    Left Index Intermediate: f_index.02.L
+    Left Index Proximal: f_index.01.L
+    Left Little Distal: 
+    Left Little Intermediate: 
+    Left Little Proximal: 
+    Left Middle Distal: 
+    Left Middle Intermediate: 
+    Left Middle Proximal: 
+    Left Ring Distal: 
+    Left Ring Intermediate: 
+    Left Ring Proximal: 
+    Left Thumb Distal: thumb.03.L
+    Left Thumb Intermediate: thumb.02.L
+    Left Thumb Proximal: thumb.01.L
+    LeftEye: ear.L
+    LeftFoot: foot.L
+    LeftHand: hand.L
+    LeftLowerArm: forearm.L
+    LeftLowerLeg: shin.L
+    LeftShoulder: shoulder.L
+    LeftToes: toe.L
+    LeftUpperArm: upper_arm.L
+    LeftUpperLeg: thigh.L
+    Neck: spine.004
+    Right Index Distal: f_index.03.R
+    Right Index Intermediate: f_index.02.R
+    Right Index Proximal: f_index.01.R
+    Right Little Distal: 
+    Right Little Intermediate: 
+    Right Little Proximal: 
+    Right Middle Distal: 
+    Right Middle Intermediate: 
+    Right Middle Proximal: 
+    Right Ring Distal: 
+    Right Ring Intermediate: 
+    Right Ring Proximal: 
+    Right Thumb Distal: thumb.03.R
+    Right Thumb Intermediate: thumb.02.R
+    Right Thumb Proximal: thumb.01.R
+    RightEye: ear.R
+    RightFoot: foot.R
+    RightHand: hand.R
+    RightLowerArm: forearm.R
+    RightLowerLeg: shin.R
+    RightShoulder: shoulder.R
+    RightToes: toe.R
+    RightUpperArm: upper_arm.R
+    RightUpperLeg: thigh.R
+    Spine: spine.001
+    UpperChest: spine.003
