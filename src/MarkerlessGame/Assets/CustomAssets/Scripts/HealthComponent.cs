@@ -9,7 +9,7 @@ public class HealthComponent : MonoBehaviour, IHitResponder
     public float maxHealth = 100f;
     private float _currentHealth;
 
-    private void Awake() => SetHealth(maxHealth);
+    private void Start() => SetHealth(maxHealth);
 
     public void SetHealth(float value)
     {
@@ -50,12 +50,13 @@ public class HealthComponent : MonoBehaviour, IHitResponder
     {
         Debug.Log("Health at 0, object is dead");
 
-        DefeatEvent defeatEvent = new DefeatEvent
-        {
-            victim = gameObject
-        };
+		HealthDepletedContext context = new HealthDepletedContext
+		{
+			entity = gameObject,
+			healthComponent = this
+		};
 
-        GameEventBus.Raise(defeatEvent);
+		GameEventBus.Raise(context);
 
         if (destroyOnDeath)
         {

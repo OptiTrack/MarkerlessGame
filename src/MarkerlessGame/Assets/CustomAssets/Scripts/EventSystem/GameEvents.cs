@@ -12,11 +12,12 @@ public struct HitContext : IEventPayload
     public GameObject attacker;
     public GameObject victim;
     public float baseDamage;
+    public float hitVelocity;
 }
 
-public struct DefeatEvent : IEventPayload
+public struct RoundOverContext : IEventPayload
 {
-    public GameObject victim; // Easier to track than "winner" in health components
+    public GameObject winner;
     public float timeLeft;
 
     // Change or add data as needed
@@ -32,4 +33,18 @@ public struct HealthAdjustedContext : IEventPayload
     public GameObject entity;
     public HealthComponent healthComponent;
     public float newHealth;
+}
+
+// Seperate event context for easier and more explicit tracking and subscribing
+public struct HealthDepletedContext : IEventPayload
+{
+    public GameObject entity;
+    public HealthComponent healthComponent;
+}
+
+public struct SceneTransitionRequest : IEventPayload
+{
+    public string sceneName;
+    public float timeDelayInSec;
+    // doTransitionAnim? ...
 }

@@ -120,9 +120,9 @@ public class ScoreTrackerTest
         healthComponent.SetHealth(remainingHealth);
 
         // New defeat context in which the player one (i.e. the victim was the enemy game object)
-        DefeatEvent context = new DefeatEvent
+        RoundOverContext context = new RoundOverContext
         {
-            victim = enemy,
+            winner = player,
             timeLeft = timeLeft
         };
 
@@ -151,9 +151,9 @@ public class ScoreTrackerTest
         healthComponent.SetHealth(0);
 
         // New defeat context in which the player lost (i.e. player is the victim)
-        DefeatEvent context = new DefeatEvent
+        RoundOverContext context = new RoundOverContext
         {
-            victim = player,
+            winner = player,
             timeLeft = timeLeft
         };
 
@@ -180,9 +180,9 @@ public class ScoreTrackerTest
         healthComponent.SetHealth(remainingHealth);
 
         // New defeat context in which no-one won and time ran out (i.e. no victim, fight was a "draw")
-        DefeatEvent context = new DefeatEvent
+        RoundOverContext context = new RoundOverContext
         {
-            victim = null,
+            winner = null,
             timeLeft = 0
         };
 
