@@ -32,13 +32,10 @@ public class LeaderboardUIController : MonoBehaviour
 
     private void Start()
     {
-        SetButtonGroup(leaderboardButtons, true);
-        SetButtonGroup(initialsPopupButtons, false);
-    }
-
-    private void OnEnable()
-    {
+      
         UIDocument uiDocument = GetComponent<UIDocument>();
+
+        _scoreTracker = GameObject.FindAnyObjectByType<ScoreTracker>();
 
         if (uiDocument == null)
         {
@@ -92,16 +89,34 @@ public class LeaderboardUIController : MonoBehaviour
         if (_saveButton != null)
             _saveButton.clicked += OpenInitialsPopup;
 
-        _playerScore = _scoreTracker.GetCurrentScore();
+        if (_scoreTracker != null)
+        {
+            _playerScore = _scoreTracker.GetCurrentScore();
+            Debug.Log(_scoreTracker.GetCurrentScore());
+        }
+        else
+        {
+            _playerScore = 0;
+        }
+            
         _scoreSaved = false;
 
         RefreshLeaderboard();
-        
+
+        SetButtonGroup(leaderboardButtons, true);
+        SetButtonGroup(initialsPopupButtons, false);
     }
 
     private void RefreshLeaderboard()
     {
+        Debug.Log("Refreshing leaderboard!");
+
         LeaderboardData data = _leaderboard.GetScores();
+
+        foreach (LeaderboardEntry entry in data.entries)
+        {
+            Debug.Log(entry);
+        }
 
         if (data == null || data.entries == null)
         {

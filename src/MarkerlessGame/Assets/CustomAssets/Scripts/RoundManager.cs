@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 
 public class RoundManager : MonoBehaviour
@@ -55,6 +56,16 @@ public class RoundManager : MonoBehaviour
         if (startOnAwake)
         {
             StartTimer();
+        }
+    }
+
+    private void Start()
+    {
+        ScoreTracker scoreTracker = GameObject.FindAnyObjectByType<ScoreTracker>();
+
+        if (scoreTracker != null)
+        {
+            scoreTracker.UpdateCurrentScore(0);
         }
     }
 
