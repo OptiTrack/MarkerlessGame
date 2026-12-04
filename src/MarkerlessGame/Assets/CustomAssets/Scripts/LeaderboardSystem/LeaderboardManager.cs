@@ -99,6 +99,7 @@ public class LeaderboardManager : MonoBehaviour
         {
             SaveScores();
         }
+        Debug.Log("LeaderboardManager: Added entry");
     }
 
     public void AddEntryByJson(string entryJson)

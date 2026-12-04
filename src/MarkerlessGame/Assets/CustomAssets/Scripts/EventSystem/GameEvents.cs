@@ -35,6 +35,12 @@ public struct HealthAdjustedContext : IEventPayload
     public float newHealth;
 }
 
+public struct ButtonHit : IEventPayload
+{
+    public string buttonName;
+    public float cooldownDuration;
+}
+
 // Seperate event context for easier and more explicit tracking and subscribing
 public struct HealthDepletedContext : IEventPayload
 {
