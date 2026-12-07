@@ -64,6 +64,7 @@ jobs:
         with:
           projectPath: src/MarkerlessGame
           targetPlatform: StandaloneWindows64
+          allowDirtyBuild: true
 
       - uses: actions/upload-artifact@v4
         with:
