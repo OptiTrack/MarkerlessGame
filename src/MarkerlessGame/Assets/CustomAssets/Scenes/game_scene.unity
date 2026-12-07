@@ -166,6 +166,7 @@ MonoBehaviour:
   fireOnDeathEvent: 1
   destroyOnDeath: 0
   maxHealth: 100
+  canTakeDamage: 1
 --- !u!1 &9931959
 GameObject:
   m_ObjectHideFlags: 0
@@ -389,6 +390,7 @@ MonoBehaviour:
   fireOnDeathEvent: 1
   destroyOnDeath: 0
   maxHealth: 100
+  canTakeDamage: 1
 --- !u!4 &507898265 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2221872609835778665, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
@@ -406,6 +408,7 @@ GameObject:
   - component: {fileID: 589494068}
   - component: {fileID: 589494070}
   - component: {fileID: 589494071}
+  - component: {fileID: 589494072}
   m_Layer: 0
   m_Name: UI
   m_TagString: Untagged
@@ -477,6 +480,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 077da34d2d6ef486eb296d3fc5ccd220, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Scripts::ScoreUIController
+--- !u!114 &589494072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 589494066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81acadebf377a5d49bac4a9de2ddb4e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Scripts::TimerUIController
+  roundManager: {fileID: 1128309539}
 --- !u!1 &813801906
 GameObject:
   m_ObjectHideFlags: 0
@@ -574,6 +590,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Scripts::Hurtbox
   damageMultiplier: 1
+  isListening: 1
 --- !u!1 &853214539
 GameObject:
   m_ObjectHideFlags: 0
@@ -671,11 +688,110 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Scripts::Hurtbox
   damageMultiplier: 1
+  isListening: 1
 --- !u!4 &928966199 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -3990698397054048210, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
   m_PrefabInstance: {fileID: 365284767}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1100444536
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1100444537}
+  - component: {fileID: 1100444538}
+  m_Layer: 0
+  m_Name: BlockChecker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1100444537
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1100444536}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1789428787}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1100444538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1100444536}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0dc56fa641180b40b42436bab10dffb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Scripts::BlockChecker
+  targetTag: Player
+  targetHurtbox: {fileID: 0}
+  isBlocking: 0
+--- !u!1 &1128309538
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1128309540}
+  - component: {fileID: 1128309539}
+  m_Layer: 0
+  m_Name: RoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1128309539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1128309538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58cb00c9e8ba2aa418472a513a7be7f1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Scripts::RoundManager
+  timeLeftInSec: 0
+  _roundTimeInSec: 60
+  startOnAwake: 1
+  currentRoundStats:
+    hitsLanded: 0
+    hitsDodged: 0
+    hitsBlocked: 0
+--- !u!4 &1128309540
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1128309538}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.70239, y: 0, z: 17.19728}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1136835634
 GameObject:
   m_ObjectHideFlags: 0
@@ -689,6 +805,7 @@ GameObject:
   - component: {fileID: 1136835638}
   - component: {fileID: 1136835637}
   - component: {fileID: 1136835636}
+  - component: {fileID: 1136835640}
   m_Layer: 6
   m_Name: Hitbox
   m_TagString: Player
@@ -788,6 +905,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Scripts::Hitbox
   attack: {fileID: 11400000, guid: 4832ad5e18e362541a02f8920fd20e11, type: 2}
   speedCalculator: {fileID: 1136835638}
+--- !u!114 &1136835640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1136835634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9488072dcb5d8f741aec80cdfa4d4902, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Scripts::BlockMarker
 --- !u!1 &1196942893
 GameObject:
   m_ObjectHideFlags: 0
@@ -940,6 +1069,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Scripts::Hurtbox
   damageMultiplier: 1
+  isListening: 1
 --- !u!136 &1546297158
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -990,6 +1120,11 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!4 &1789428787 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8492146700551767307, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
+  m_PrefabInstance: {fileID: 2076487655}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1804224229 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3780837713738550241, guid: bc4be58aa6aac32468cb0550354e8b4b, type: 3}
@@ -1013,6 +1148,7 @@ GameObject:
   - component: {fileID: 1824403300}
   - component: {fileID: 1824403299}
   - component: {fileID: 1824403298}
+  - component: {fileID: 1824403302}
   m_Layer: 6
   m_Name: Hitbox
   m_TagString: Player
@@ -1112,6 +1248,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Scripts::Hitbox
   attack: {fileID: 11400000, guid: 4832ad5e18e362541a02f8920fd20e11, type: 2}
   speedCalculator: {fileID: 1824403300}
+--- !u!114 &1824403302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1824403296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9488072dcb5d8f741aec80cdfa4d4902, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Scripts::BlockMarker
 --- !u!1 &1849172493
 GameObject:
   m_ObjectHideFlags: 0
@@ -1632,7 +1780,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 16.527
+      value: 16.357
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1684,6 +1832,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 512692388464724648, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 813801907}
+    - targetCorrespondingSourceObject: {fileID: -8492146700551767307, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1100444537}
     - targetCorrespondingSourceObject: {fileID: 2543606916810389791, guid: bec5e11be2df2224a953418a6788c8b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1824403297}
@@ -1756,6 +1907,7 @@ MonoBehaviour:
   fireOnDeathEvent: 1
   destroyOnDeath: 0
   maxHealth: 100
+  canTakeDamage: 1
 --- !u!1 &2145257739
 GameObject:
   m_ObjectHideFlags: 0
@@ -1830,6 +1982,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Scripts::Hurtbox
   damageMultiplier: 1
+  isListening: 1
 --- !u!136 &2145257743
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -1863,5 +2016,6 @@ SceneRoots:
   - {fileID: 9931961}
   - {fileID: 384506}
   - {fileID: 1464415322}
+  - {fileID: 1128309540}
   - {fileID: 2076487655}
   - {fileID: 365284767}

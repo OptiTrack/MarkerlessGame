@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 
 public class RoundManager : MonoBehaviour
@@ -58,6 +59,16 @@ public class RoundManager : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        ScoreTracker scoreTracker = GameObject.FindAnyObjectByType<ScoreTracker>();
+
+        if (scoreTracker != null)
+        {
+            scoreTracker.UpdateCurrentScore(0);
+        }
+    }
+
     void Update()
     {
         if (!isTimerStopped)
@@ -65,7 +76,7 @@ public class RoundManager : MonoBehaviour
             timeLeftInSec -= Time.deltaTime;
         }
 
-        if (timeLeftInSec <= 0)
+        if (timeLeftInSec <= 0 && !isTimerStopped)
         {
             StopTimer();
             HandleRoundEnd();
@@ -115,6 +126,8 @@ public class RoundManager : MonoBehaviour
     private void HandleRoundEnd(GameObject winner = null)
     {
         Debug.Log("Round ending!");
+
+        StopTimer();
 
         RoundOverContext roundContext = new RoundOverContext
         {
