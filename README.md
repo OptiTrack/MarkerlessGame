@@ -19,7 +19,7 @@ This is a boxing video game where players face off against colossal monsters in 
 
 ## How to Access or Try It
 
-[See the Releases Section]
+[See CONTRIBUTING.md]
 
 **System requirements:**
 
