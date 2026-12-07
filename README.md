@@ -13,7 +13,7 @@ This is a boxing video game where players face off against colossal monsters in 
 - **Feature 3** - Choose from 3 different difficulties
 - **Feature 4** - Find and exploit an enemy's weakness
 
-[Insert Image of Game]
+<img src="https://github.com/OptiTrack/MarkerlessGame/blob/dev/src/MarkerlessGame/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-12k7mf61rk26lr1lp87cq1awxetr-2109770.png">
 
 
 
