@@ -3,11 +3,15 @@ using UnityEngine;
 
 public class TestLeaderboardUI : MonoBehaviour
 {
-    public TextMeshPro text;
+    public TextMeshProUGUI text;
     public LeaderboardManager leaderboard;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
+    {
+        Refresh();
+    }
+
+    public void Refresh()
     {
         string newText = "";
         LeaderboardData data = leaderboard.GetScores();
@@ -17,11 +21,5 @@ public class TestLeaderboardUI : MonoBehaviour
         }
 
         text.text = newText;
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 }
