@@ -111,3 +111,5 @@ InitTestScene*.unity*
 /core.*
 
 src/MarkerlessGame/Library/Search/*
+
+*.orig*
