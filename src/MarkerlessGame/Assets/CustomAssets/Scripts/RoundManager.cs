@@ -1,6 +1,8 @@
 using System;
 using TMPro;
 using UnityEngine;
+using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class RoundManager : MonoBehaviour
 {
@@ -18,10 +20,21 @@ public class RoundManager : MonoBehaviour
     [SerializeField] private float _roundTimeInSec = 60;
     private bool isTimerStopped = true;
 
+    private float _initCountdownTimeInSec = 4.0f;
+    [SerializeField] private float _countdownTimeInSec = 4.0f;
+    [SerializeField] private TextMeshProUGUI _countdownText;
+    [SerializeField] private TextMeshProUGUI _winnerText;
+    private bool _doStartCountdown = false;
+    private bool _doEndCountdown = false;
+
     public bool startOnAwake = false;
 
     private GameObject player;
     private GameObject enemy;
+
+    [SerializeField] private Animator _enemyAnimator;
+    [SerializeField] private HealthComponent _enemyHealthComponent;
+    [SerializeField] private HealthComponent _playerHealthComponent;
 
     public RoundStats currentRoundStats;
 
@@ -29,12 +42,14 @@ public class RoundManager : MonoBehaviour
     {
         GameEventBus.Subscribe<HitContext>(RecordHit);
         GameEventBus.Subscribe<HealthDepletedContext>(OnHealthDepletion);
+        GameEventBus.Subscribe<SceneTransitionFinish>(HandleFightPrep);
     }
 
     private void OnDisable()
     {
         GameEventBus.Unsubscribe<HitContext>(RecordHit);
         GameEventBus.Unsubscribe<HealthDepletedContext>(OnHealthDepletion);
+        GameEventBus.Unsubscribe<SceneTransitionFinish>(HandleFightPrep);
     }
 
     private void Awake()
@@ -52,6 +67,13 @@ public class RoundManager : MonoBehaviour
         {
             Debug.LogError("Could not find enemy object in scene");
         }
+
+        _enemyAnimator.SetBool("stayIdle", true);
+        _enemyHealthComponent.canTakeDamage = false;
+        _playerHealthComponent.canTakeDamage = false;
+
+        _countdownText.enabled = false;
+        _winnerText.enabled = false;
 
         if (startOnAwake)
         {
@@ -71,7 +93,39 @@ public class RoundManager : MonoBehaviour
 
     void Update()
     {
-        if (!isTimerStopped)
+        if (_doStartCountdown)
+        {
+            _countdownText.text = $"Fight starting in {(int)_countdownTimeInSec}....";
+            _countdownTimeInSec -= Time.deltaTime;
+
+            if (_countdownTimeInSec <= 0)
+            {
+                _doStartCountdown = false;
+                StartCoroutine(StartRound());
+            }
+        }
+        else if (_doEndCountdown)
+        {
+            _countdownText.text = $"Continuing to leaderboard in {(int)_countdownTimeInSec}....";
+            _countdownTimeInSec -= Time.deltaTime;
+
+            if (_countdownTimeInSec <= 0)
+            {
+                _doEndCountdown = false;
+
+                _countdownText.enabled = false;
+
+                SceneTransitionRequest request = new SceneTransitionRequest
+                {
+                    sceneName = "leaderboard",
+                    doAnim = true,
+                    timeDelayInSec = -1.0f
+                };
+
+                GameEventBus.Raise<SceneTransitionRequest>(request);
+            }
+        }
+        else if (!isTimerStopped)
         {
             timeLeftInSec -= Time.deltaTime;
         }
@@ -83,17 +137,47 @@ public class RoundManager : MonoBehaviour
         }
     }
 
-    public void StartRouund()
+    private void HandleFightPrep(SceneTransitionFinish request)
+    { 
+        _countdownText.enabled = true;
+        _doStartCountdown = true;
+        _countdownTimeInSec = _initCountdownTimeInSec;
+    }
+
+    private IEnumerator StartRound()
     {
         StartTimer();
 
         // Reset round stats
         currentRoundStats = new RoundStats();
+
+        _enemyAnimator.SetBool("stayIdle", false);
+        _enemyHealthComponent.canTakeDamage = true;
+        _playerHealthComponent.canTakeDamage = true;
+
+        _countdownText.text = "FIGHT!";
+
+        yield return new WaitForSeconds(1.0f);
+
+        _countdownText.enabled = false;
     }
 
-    public void EndRound()
+    private IEnumerator EndRound(GameObject winner)
     {
-        HandleRoundEnd();
+        _enemyAnimator.SetBool("stayIdle", true);
+        _enemyHealthComponent.canTakeDamage = false;
+        _playerHealthComponent.canTakeDamage = false;
+
+        string winnerString = winner == null ? "No-one" : winner.tag;
+
+        _winnerText.enabled = true;
+        _winnerText.text = $"Winner: {winnerString}!";
+
+        yield return new WaitForSeconds(2.0f);
+
+        _doEndCountdown = true;
+        _countdownText.enabled = true;
+        _countdownTimeInSec = _initCountdownTimeInSec;
     }
 
     public void StartTimer(bool reset = true)
@@ -136,6 +220,8 @@ public class RoundManager : MonoBehaviour
         };
 
         GameEventBus.Raise(roundContext);
+
+        StartCoroutine(EndRound(winner));
     }
 
     private void RecordHit(HitContext context)

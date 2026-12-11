@@ -1,36 +1,28 @@
 {
     "entries": [
         {
+            "name": "DIK",
+            "score": 14760
+        },
+        {
             "name": "ASS",
+            "score": 14670
+        },
+        {
+            "name": "DTK",
             "score": 14550
+        },
+        {
+            "name": "TKC",
+            "score": 8300
         },
         {
             "name": "MJH",
             "score": 2400
         },
         {
-            "name": "DTK",
-            "score": 1700
-        },
-        {
-            "name": "Dylan",
-            "score": 100
-        },
-        {
-            "name": "Skylar",
-            "score": 100
-        },
-        {
-            "name": "Brett",
-            "score": 100
-        },
-        {
-            "name": "Michael",
-            "score": 100
-        },
-        {
-            "name": "Tiffany",
-            "score": 100
+            "name": "BET",
+            "score": 1350
         }
     ]
 }

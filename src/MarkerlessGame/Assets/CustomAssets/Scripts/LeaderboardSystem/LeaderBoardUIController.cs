@@ -384,7 +384,14 @@ public class LeaderboardUIController : MonoBehaviour
 
     public void RetryLevel()
     {
-        Debug.Log("Clicked Retry Button");
+        SceneTransitionRequest request = new SceneTransitionRequest
+        {
+            sceneName = "test_game_scene",
+            doAnim = true,
+            timeDelayInSec = -1.0f
+        };
+
+        GameEventBus.Raise<SceneTransitionRequest>(request);
     }
 
     public void ConfirmInitials()
@@ -417,7 +424,6 @@ public class LeaderboardUIController : MonoBehaviour
             }
         }
     }
-
 }
 
 

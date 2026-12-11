@@ -14,14 +14,14 @@ public class HealthComponent : MonoBehaviour, IHitResponder
 
     public void SetHealth(float value)
     {
-        if (!canTakeDamage)
+        if (!canTakeDamage && value < _currentHealth)
         {
             Debug.Log("Can't take damage!");
             return;
         }
 
         _currentHealth = Mathf.Clamp(value, 0, maxHealth);
-        // Debug.Log($"Health set to {_currentHealth}");
+        Debug.Log($"Health set to {_currentHealth}");
 
         HealthAdjustedContext healthAdjustedContext = new HealthAdjustedContext
         {

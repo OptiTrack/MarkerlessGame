@@ -1,6 +1,4 @@
-using UnityEditor.Build;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class ScoreTracker : MonoBehaviour
 {

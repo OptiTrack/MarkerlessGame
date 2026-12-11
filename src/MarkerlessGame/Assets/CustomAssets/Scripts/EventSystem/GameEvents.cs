@@ -52,5 +52,10 @@ public struct SceneTransitionRequest : IEventPayload
 {
     public string sceneName;
     public float timeDelayInSec;
-    // doTransitionAnim? ...
+    public bool doAnim;
+}
+
+public struct SceneTransitionFinish : IEventPayload
+{
+
 }
