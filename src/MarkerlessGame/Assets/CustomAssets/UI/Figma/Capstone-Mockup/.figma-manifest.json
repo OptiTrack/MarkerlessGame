@@ -18429,6 +18429,1132 @@
                     "name": "icon-outline-null"
                 }
             ]
+        },
+        {
+            "assetName": "Score-Summary",
+            "rootNodeId": "178:1863",
+            "contentHash": "56a3fe1dcdc70867",
+            "generated": [
+                "images/img-1gtr4tr1pqv7bv0qk09dt001mrio-149.png",
+                "images/img-1m672qu03fuzpl1ryx93p0zdgssl-5607.png",
+                "images/img-0vp6fhs0dotd0800hhowt0it4i0l-270.png",
+                "Score-Summary.uss",
+                "Score-Summary.uxml"
+            ],
+            "tokens": [],
+            "nodes": [
+                {
+                    "figmaNodeId": "178:1863",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "1440px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "960px"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#000"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "178:2005",
+                    "cssClass": "",
+                    "styleClass": "retrylevelbutton",
+                    "doc": "Score-Summary",
+                    "path": "1/1",
+                    "tag": "Button",
+                    "classes": "retrylevelbutton unity-button",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "width",
+                            "v": "778px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "135px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "9.659px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "9.659px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "9.659px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "9.659px"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "column"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "center"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "flex-start"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#C22"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "67.615px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "332px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "933px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "178:1882",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "70px"
+                        },
+                        {
+                            "k": "-unity-font-style",
+                            "v": "bold"
+                        },
+                        {
+                            "k": "letter-spacing",
+                            "v": "2.397px"
+                        },
+                        {
+                            "k": "-unity-text-align",
+                            "v": "middle-center"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "492px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "-94px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "178:2080",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "729.915px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "212px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "356px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "73px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "178:2091",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/3/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "729.915px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "91.999px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "0px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "178:2092",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/3/1/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "730px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "242px"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "16px"
+                        },
+                        {
+                            "k": "background-image",
+                            "v": "url(\"project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1m672qu03fuzpl1ryx93p0zdgssl-5607.png?fileID=2800000&guid=4a3dd7a68f1da40c8a6232b8e5db29bb&type=3#img-1m672qu03fuzpl1ryx93p0zdgssl-5607\")"
+                        },
+                        {
+                            "k": "-unity-background-scale-mode",
+                            "v": "scale-to-fit"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "178:2082",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/3/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "color",
+                            "v": "#D9D9D9"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "60px"
+                        },
+                        {
+                            "k": "-unity-text-align",
+                            "v": "middle-center"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "277px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "60px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:190",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "width",
+                            "v": "730px"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "column"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "flex-start"
+                        },
+                        {
+                            "k": "position",
+                            "v": "absolute"
+                        },
+                        {
+                            "k": "left",
+                            "v": "356px"
+                        },
+                        {
+                            "k": "top",
+                            "v": "405px"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:191",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/1",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "94px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "space-between"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:192",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/1/1",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#D9D9D9"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "42px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:193",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/1/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "50px"
+                        },
+                        {
+                            "k": "-unity-text-align",
+                            "v": "middle-right"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:194",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/2",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "height",
+                            "v": "2px"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "rgba(204, 34, 34, 0.28)"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:195",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/3",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "94px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "space-between"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:196",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/3/1",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#D9D9D9"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "42px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:197",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/3/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "50px"
+                        },
+                        {
+                            "k": "-unity-text-align",
+                            "v": "middle-right"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:198",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/4",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "height",
+                            "v": "2px"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "rgba(204, 34, 34, 0.28)"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:199",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/5",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "94px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "space-between"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:200",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/5/1",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#D9D9D9"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "42px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:201",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/5/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "50px"
+                        },
+                        {
+                            "k": "-unity-text-align",
+                            "v": "middle-right"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:202",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/6",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "height",
+                            "v": "2px"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "rgba(204, 34, 34, 0.28)"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:203",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/7",
+                    "tag": "VisualElement",
+                    "classes": "",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "height",
+                            "v": "94px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "0px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "34px"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "space-between"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "center"
+                        },
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "align-self",
+                            "v": "stretch"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "row"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:204",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/7/1",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#D9D9D9"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "42px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                },
+                {
+                    "figmaNodeId": "180:205",
+                    "cssClass": "",
+                    "styleClass": "",
+                    "doc": "Score-Summary",
+                    "path": "1/4/7/2",
+                    "tag": "Label",
+                    "classes": "unity-label",
+                    "props": [
+                        {
+                            "k": "flex-shrink",
+                            "v": "0"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "50px"
+                        },
+                        {
+                            "k": "-unity-text-align",
+                            "v": "middle-right"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ]
+                }
+            ],
+            "components": [
+                {
+                    "className": "retrylevelbutton",
+                    "masterNodeId": "155:809",
+                    "props": [
+                        {
+                            "k": "display",
+                            "v": "flex"
+                        },
+                        {
+                            "k": "width",
+                            "v": "375.441px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74.884px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "flex-direction",
+                            "v": "column"
+                        },
+                        {
+                            "k": "justify-content",
+                            "v": "center"
+                        },
+                        {
+                            "k": "align-items",
+                            "v": "flex-start"
+                        },
+                        {
+                            "k": "background-color",
+                            "v": "#C22"
+                        },
+                        {
+                            "k": "color",
+                            "v": "#FFF"
+                        },
+                        {
+                            "k": "-unity-font-definition",
+                            "v": "url(\"project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&guid=da04db8891b4a41e4b1cb2ebf42d8bed&type=3#Oxanium-VariableFont_wght\")"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "37.442px"
+                        },
+                        {
+                            "k": "white-space",
+                            "v": "nowrap"
+                        }
+                    ],
+                    "doc": "Score-Summary"
+                }
+            ],
+            "states": [
+                {
+                    "className": "retrylevelbutton",
+                    "pseudo": ":active",
+                    "figmaNodeId": "155:823",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "375.441px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74.884px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "opacity",
+                            "v": "0.78"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "37.442px"
+                        }
+                    ],
+                    "doc": "Score-Summary"
+                },
+                {
+                    "className": "retrylevelbutton",
+                    "pseudo": ":disabled",
+                    "figmaNodeId": "155:830",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "375.441px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74.884px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "opacity",
+                            "v": "0.4"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "37.442px"
+                        }
+                    ],
+                    "doc": "Score-Summary"
+                },
+                {
+                    "className": "retrylevelbutton",
+                    "pseudo": ":hover",
+                    "figmaNodeId": "155:816",
+                    "props": [
+                        {
+                            "k": "width",
+                            "v": "375.441px"
+                        },
+                        {
+                            "k": "height",
+                            "v": "74.884px"
+                        },
+                        {
+                            "k": "padding-top",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-right",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-bottom",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "padding-left",
+                            "v": "5.349px"
+                        },
+                        {
+                            "k": "opacity",
+                            "v": "0.92"
+                        },
+                        {
+                            "k": "font-size",
+                            "v": "37.442px"
+                        }
+                    ],
+                    "doc": "Score-Summary"
+                }
+            ],
+            "templateNames": [],
+            "classNames": [
+                {
+                    "key": "0abc403923c4fbb18253726d8a389cbdfc552f1f",
+                    "name": "retrylevelbutton"
+                },
+                {
+                    "key": "28b629cbd4404a7e993981d7691214a225a67dd1",
+                    "name": "icon-outline-null"
+                }
+            ]
         }
     ],
     "matchedMappings": [],

@@ -1,0 +1,34 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/Score-Summary.uss?fileID=7433441132597879392&amp;guid=2bff7e56baccf44bbbb4d3919ec135b2&amp;type=3#Score-Summary"/>
+    <ui:VisualElement name="VisualElement" style="width: 960px; height: 1440px; background-color: rgb(0, 0, 0); flex-shrink: 0;">
+        <ui:Button text="CONTINUE" class="retrylevelbutton unity-button" style="width: 778px; height: 135px; padding: 9.659px; position: relative; left: auto; top: 80%; font-size: 67.615px; align-items: flex-start; align-self: center;"/>
+        <ui:Label text="FINAL SCORE" class="unity-label" style="color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 70px; -unity-font-style: bold; letter-spacing: 2.397px; -unity-text-align: middle-center; white-space: nowrap;"/>
+        <ui:VisualElement style="width: 729.915px; height: 212px; align-self: center; top: 8%;">
+            <ui:VisualElement style="width: 729.915px; height: 91.999px; position: absolute; left: 0; top: 0;">
+                <ui:VisualElement style="width: 730px; height: 242px; position: absolute; left: 0; top: 16px; background-image: url(&quot;project://database/Assets/CustomAssets/UI/Figma/Capstone-Mockup/images/img-1m672qu03fuzpl1ryx93p0zdgssl-5607.png?fileID=2800000&amp;guid=4a3dd7a68f1da40c8a6232b8e5db29bb&amp;type=3#img-1m672qu03fuzpl1ryx93p0zdgssl-5607&quot;); -unity-background-scale-mode: scale-to-fit;"/>
+            </ui:VisualElement>
+            <ui:Label text="90090&#10;PTS" name="Score" class="unity-label" style="color: rgb(217, 217, 217); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 60px; -unity-text-align: middle-center; white-space: nowrap; position: absolute; left: 277px; top: 60px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement style="display: flex; width: 730px; flex-direction: column; align-items: flex-start; align-self: center; top: 18%;">
+            <ui:VisualElement style="display: flex; height: 94px; padding: 0 34px; justify-content: space-between; align-items: center; flex-shrink: 0; align-self: stretch; flex-direction: row;">
+                <ui:Label text="HITS LANDED" class="unity-label" style="flex-shrink: 0; color: rgb(217, 217, 217); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 42px; white-space: nowrap;"/>
+                <ui:Label text="48" name="Hits_Landed" class="unity-label" style="flex-shrink: 0; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 50px; -unity-text-align: middle-right; white-space: nowrap;"/>
+            </ui:VisualElement>
+            <ui:VisualElement style="height: 2px; flex-shrink: 0; align-self: stretch; background-color: rgba(204, 34, 34, 0.28);"/>
+            <ui:VisualElement style="display: flex; height: 94px; padding: 0 34px; justify-content: space-between; align-items: center; flex-shrink: 0; align-self: stretch; flex-direction: row;">
+                <ui:Label text="HITS DODGED" class="unity-label" style="flex-shrink: 0; color: rgb(217, 217, 217); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 42px; white-space: nowrap;"/>
+                <ui:Label text="16" name="Hits_Dodged" class="unity-label" style="flex-shrink: 0; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 50px; -unity-text-align: middle-right; white-space: nowrap;"/>
+            </ui:VisualElement>
+            <ui:VisualElement style="height: 2px; flex-shrink: 0; align-self: stretch; background-color: rgba(204, 34, 34, 0.28);"/>
+            <ui:VisualElement style="display: flex; height: 94px; padding: 0 34px; justify-content: space-between; align-items: center; flex-shrink: 0; align-self: stretch; flex-direction: row;">
+                <ui:Label text="HITS BLOCKED" class="unity-label" style="flex-shrink: 0; color: rgb(217, 217, 217); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 42px; white-space: nowrap;"/>
+                <ui:Label text="12" name="Hits_Blocked" class="unity-label" style="flex-shrink: 0; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 50px; -unity-text-align: middle-right; white-space: nowrap;"/>
+            </ui:VisualElement>
+            <ui:VisualElement style="height: 2px; flex-shrink: 0; align-self: stretch; background-color: rgba(204, 34, 34, 0.28);"/>
+            <ui:VisualElement style="display: flex; height: 94px; padding: 0 34px; justify-content: space-between; align-items: center; flex-shrink: 0; align-self: stretch; flex-direction: row;">
+                <ui:Label text="TIME REMAINING" class="unity-label" style="flex-shrink: 0; color: rgb(217, 217, 217); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 42px; white-space: nowrap;"/>
+                <ui:Label text="00:24" name="Time" class="unity-label" style="flex-shrink: 0; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Oxanium-VariableFont_wght.ttf?fileID=12800000&amp;guid=da04db8891b4a41e4b1cb2ebf42d8bed&amp;type=3#Oxanium-VariableFont_wght&quot;); font-size: 50px; -unity-text-align: middle-right; white-space: nowrap;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
