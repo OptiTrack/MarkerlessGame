@@ -27,6 +27,27 @@ The game application is responsible for interpreting motion tracking data and tr
 #### C4 Level 2 — Container Diagram
 ![Container Diagram](./diagrams/c4_level2.png)
 
+### Internal Architecture
+
+The Unity Game Application is composed of several systems responsible for coordinating gameplay, managing game state, and handling communication between components.
+
+The game uses an event-driven communication system to allow scripts to communicate without requiring direct references to one another. The `GameEventBus` provides a shared mechanism for scripts to subscribe to and raise events in response to gameplay actions.
+
+The primary systems and their responsibilities are outlined below.
+
+| System | Responsibility |
+|---|---|
+| Game Event System | Facilitates communication between scripts through events |
+| Game Manager | Manages persistent objects across scene transitions |
+| Scene Loader | Handles transitions between game scenes |
+| Round Manager | Tracks round progression, game statistics, and the round timer |
+| Health System | Manages player and enemy health, damage, and defeat conditions |
+| Score System | Tracks points earned through gameplay and applies win bonuses |
+| Leaderboard System | Manages leaderboard entries and persistent score storage |
+| Enemy Behavior System | Manages enemy behavior during a fight |
+
+The leaderboard is stored locally in a JSON file, with entries organized by player name and score. The implementation of other gameplay systems may evolve as development continues.
+
 ### Interfaces and Contracts
 
 The system relies on the following interfaces between its major components.
@@ -40,15 +61,15 @@ The system relies on the following interfaces between its major components.
 | Animation Interface | Unity Scripts | Unity Animation System | Triggers player and enemy animations |
 | Rendering Interface | Unity Game Application | TV Display | Outputs rendered gameplay |
 
-Data contracts are a deferred descision as we are still in the phase of planning game mechanics and visual concepts.
+Data contracts are a deferred decision as we are still in the phase of planning game mechanics and visual concepts.
 
 ### Data Model
 
 The game uses runtime data representing the player, motion tracking information, enemies, collisions, and gameplay progression.
 
-The runtime data model is expected to be implemented using Unity objects, scripts, and data structures though the exact data model is currently a deferred descision.
+The runtime data model is expected to be implemented using Unity objects, scripts, and data structures, though the exact data model is currently a deferred decision.
 
-No persistent database is currently identified as a requirement. Persistence needs, such as score storage or session records, will be decided at a later date.
+Leaderboard data is persisted locally in a JSON file. Other persistence needs, such as session records or additional player data, will be decided at a later date.
 
 ### Deployment 
 
@@ -60,17 +81,14 @@ The following decisions are intentionally deferred until the team has sufficient
 
 | Decision | Reason for Deferral |
 |---|---|
-| Exact Motive-to-Unity integration method | Requires confirmation of available APIs, SDKs, and data formats |
-| Data Contracts and Data Model | Requires additional meeting between all group members to decide on a data model before development, which will happen early in our development process |
-| Hitbox sizing and collision rules | Requires gameplay prototyping and calibration |
-| Animation implementation details | Requires selection and integration of character assets |
-| Persistent score storage | Not necessary for the initial walking skeleton |
+| Animation implementation details | Requires detailed list of enemy behaviors and a second motion capture recording session |
 | Packaging and installation process | Depends on the final deployment environment |implementation |
+| Live motion tracking integration | Deferred until access to the live camera setup is available |
 
 ### Open Technical Questions
 
 The following questions remain open and may affect implementation or deployment.
 
 - How will tracking loss or invalid skeleton data be handled? - Owner: Michael, to be answered when recorded data becomes available
-- How will player and enemy hitboxes be defined and calibrated? Owner: Dylan, to be answered Week 6-8 fall term
-- How will collision events be distinguished between different types of punches? Owner: Brett, to be answered Week 6-8 fall term
+- What performance requirements should the game meet on the final deployment? Owner: Tiffany, to be answered Week 3-4 winter term
+- How will player positioning and tracking boundaries be communicated during gameplay? Owner: Skylar, to be answered Week 5 winter term

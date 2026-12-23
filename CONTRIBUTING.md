@@ -4,7 +4,7 @@ Thank you for your interest in contributing to this project! This document provi
 
 ## Table of Contents
 
-- [Prerequisites](#prerequisites)c
+- [Prerequisites](#prerequisites)
 - [Local Setup](#local-setup)
 - [Development Workflow](#development-workflow)
 - [Running CI Locally](#running-ci-locally)
@@ -23,8 +23,8 @@ Thank you for your interest in contributing to this project! This document provi
 
 ### Optional Tools
 
-- **Visual Studio Code** - Alternative editor with CMake/C++ extensions
-- **clang-format** - For code formatting (optional but recommended)
+- **Visual Studio Code** - Alternative editor with Unity/C# extensions
+- **Motive** - (Windows only) Required for mocap user input, but play mode can be tested with mouse and keyboard
 
 ## Local Setup
 
@@ -114,7 +114,16 @@ The project uses GitHub Actions for continuous integration. You can verify your 
 
 ### Build Verification
 
-[Instructions]
+1. Open the project in Unity
+2. Use Unity Test Runner to run all tests
+3. Fix any script errors
+3. Open file->build profiles
+4. Select your desired build target (only windows is supported atm)
+5. Install any necessary files as prompted by Unity
+6. Configure any additional build settings
+7. Click build or build and run
+8. Select a destination folder (outside of the git repo)
+9. Run the resulting executable file
 
 ### Manual Testing Checklist
 
@@ -136,6 +145,21 @@ Before submitting a PR, verify:
 - start booleans with a verb (hasLoaded)
 - other variables are nouns (with or without an adjective)
 - _ prefix for private/local
+- public field declarations at the top of a class
+- For public classes and interfaces include a header of the following format listing the relevant methods to be called from other classes
+'''
+  /* 
+ClassName
+Short description of the class
+--
+--
+PublicMethodName
+Short description of method
+--
+param: description or type
+returns:description or type
+   */
+  '''
 
 ### File Organization
 
@@ -152,6 +176,8 @@ project/
 │   │   │   ├── Scenes/      # Worlds that have game objects placed in them
 │   │   │   ├── Scripts/     # C# scripts containing most of the game logic
 │   │   │   ├── Tests/       # Unit and Integration tests
+│   │   │   │   ├── EditTests/ # Edit mode tests (return void)
+│   │   │   │   ├── PlayTests/ # Play mode tests (use timing, return IEnumerator)
 │   │   │   ├── UI/          # 2D images used on a canvas to make the UI
 │   │   ├── UnityAssets/     # Game Objects, materials and scripts provided by Unity, may be useful
 ├── docs/                    # Documentation
@@ -207,7 +233,6 @@ git push -u origin feature/your-feature-name
 
 ### Definition of Done (DoD)
 
-[Fill In]
 A contribution is considered complete when:
 
 - [ ] Code builds without errors or warnings
