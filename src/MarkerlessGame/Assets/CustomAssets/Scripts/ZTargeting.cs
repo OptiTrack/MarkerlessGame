@@ -2,17 +2,11 @@ using UnityEngine;
 
 public class ZTargeting : MonoBehaviour
 {
-    public GameObject tagetObject;
+    public GameObject _targetObject;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    // LateUpdate is called once per frame after every Update call
+    void LateUpdate()
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        transform.LookAt(tagetObject.transform);
+        transform.LookAt(_targetObject.transform);
     }
 }
